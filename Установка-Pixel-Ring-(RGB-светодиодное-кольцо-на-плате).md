@@ -8,6 +8,21 @@ Pixel Ring это RGB светодиодное кольцо на плате
 
 > Важно! Перед тем как ставить Pixel Ring, нужно убедиться, что у нас доступны GPIO. Про GPIO читаем здесь. Если GPIO у нас не отображаются, то Pixel Ring работать не будет. Запомните: Нет GPIO - не работает Pixel Ring
 
+Обязательно должны быть установлены пакеты MRAA и UPM, а после проверить наличие GPIO. Пакеты MRAA и UPM спокойно и без проблем устанавливаются на Debian 9 после обновления пакетов командой `apt-get update && apt-get upgrade -y`. Если не обновить пакеты, то мы не сможем установить пакеты MRAA и UPM
+
+```
+sudo apt-get update && apt-get upgrade -y
+sudo apt install -y python-mraa python-upm libmraa1 libupm1 mraa-tools
+```
+
+Проверить наличие GPIO командой 
+```
+mraa-gpio list
+```
+
+![image](https://user-images.githubusercontent.com/64090632/226943092-58dee136-2ef8-4718-8102-7583351f04f9.png)
+
+
 Здесь почти все тоже самое как в официальной инструкции, но для работы Pixel Ring нужно установить pip install setuptools-scm
 
 ```
