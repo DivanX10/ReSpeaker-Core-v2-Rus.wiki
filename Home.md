@@ -9,7 +9,7 @@
 * [Как расширить корневой раздел, если Debian стоит на SD карте](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Как-расширить-корневой-раздел,-если-Debian-стоит-на-SD-карте)
 * [Как отформатировать SD карту](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Как-отформатировать-SD-карту)
 * [Как сменить пароль](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Как-сменить-пароль)
-* []()
+* [Установка Pixel Ring (RGB светодиодное кольцо на плате)](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Установка-Pixel-Ring-(RGB-светодиодное-кольцо-на-плате))
 * []()
 * []()
 * []()
