@@ -5,7 +5,7 @@
 * [Как отформатировать установленный образ на внутренний носитель eMMC](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Как-отформатировать-установленный-образ-на-внутренний-носитель-eMMC)
 * [Как отформатировать SD карту](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Как-отформатировать-SD-карту)
 * [Oбновление Debian 9 Stretch до Debian 10 Buster](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Oбновление-Debian-9-Stretch-до-Debian-10-Buster)
-* [Установка Docker на ReSpeaker Core v2 на встроенный носитель eMMC](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Установка-Docker-на-ReSpeaker-Core-v2-на-встроенный-носитель-eMMC)
+* [Установка Docker на ReSpeaker Core v2](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Установка-Docker-на-ReSpeaker-Core-v2)
 * [Установка Docker на ReSpeaker Core v2 на внешний носитель SD карта](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Установка-Docker-на-ReSpeaker-Core-v2-на-внешний-носитель-SD-карта)
 * [Docker перенос директории с образами и контейнерами на другой раздел](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Docker-перенос-директории-с-образами-и-контейнерами-на-другой-раздел)
 * [Автоматическое монтирование SD card](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Автоматическое-монтирование-SD-card)
