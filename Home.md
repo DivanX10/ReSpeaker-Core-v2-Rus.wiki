@@ -15,7 +15,7 @@
 * [Какие голосовые ассистенты можно использовать?](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Какие-голосовые-ассистенты-можно-использовать)
 * [Как настроить доступ по SFTP](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Как-настроить-доступ-по-SFTP)
 * [Проверка и воспроизведение записи речи](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Проверка-и-воспроизведение-записи-речи)
-* []()
+* [3D модель корпуса для ReSpeaker Core v2.0](https://www.thingiverse.com/thing:5925329)
 * []()
 * []()
 * []()
