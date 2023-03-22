@@ -1,3 +1,5 @@
+> Важно! Если Debian стоит на внутреннем носителе eMMC, то встроенного размера eMMC не хватит для контейнеров, поэтому необходимо перенести Docker на внешний носитель SD карту. Читаем [Установка Docker на ReSpeaker Core v2 на внешний носитель SD карта](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Установка-Docker-на-ReSpeaker-Core-v2-на-внешний-носитель-SD-карта). Если Debian стоит на внешнем носителе SD карта, то ставим Docker по этой документации
+
 Подготовка
 ```
 sudo apt-get update
