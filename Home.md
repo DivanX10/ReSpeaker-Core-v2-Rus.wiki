@@ -12,7 +12,7 @@
 * [Установка Pixel Ring (RGB светодиодное кольцо на плате)](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Установка-Pixel-Ring-(RGB-светодиодное-кольцо-на-плате))
 * [Установка драйвера для работы звуковой карты seeed 8mic voicecard](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Установка-драйвера-для-работы-звуковой-карты-seeed-8mic-voicecard)
 * [Установка Rhasspy Voice Assistant на Debian 10](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Установка-Rhasspy-Voice-Assistant-на-Debian-10)
-* [Какие голосовые ассистенты можно использовать?](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Какие-голосовые-ассистенты-можно-использовать)
+* [Какие голосовые ассистенты можно использовать](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Какие-голосовые-ассистенты-можно-использовать)
 * [Как настроить доступ по SFTP](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Как-настроить-доступ-по-SFTP)
 * [Проверка и воспроизведение записи речи](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Проверка-и-воспроизведение-записи-речи)
 * [3D модель корпуса для ReSpeaker Core v2.0](https://www.thingiverse.com/thing:5925329)
