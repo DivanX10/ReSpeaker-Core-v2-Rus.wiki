@@ -2,7 +2,7 @@
 
 
 * [Какой образ выбрать и что они означают](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Какой-образ-выбрать-и-что-они-означают)
-* [Как отформатировать установленный образ на внутренний носитель eMMC](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Как-отформатировать-установленный-образ-на-внутренний-носитель-eMMC)
+* [Как отформатировать установленный образ на внутреннем носителе eMMC](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Как-отформатировать-установленный-образ-на-внутреннем-носителе-eMMC)
 * [Как отформатировать SD карту](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Как-отформатировать-SD-карту)
 * [Oбновление Debian 9 Stretch до Debian 10 Buster](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Oбновление-Debian-9-Stretch-до-Debian-10-Buster)
 * [Установка Docker на ReSpeaker Core v2](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Установка-Docker-на-ReSpeaker-Core-v2)
