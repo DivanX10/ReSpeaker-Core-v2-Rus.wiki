@@ -6,5 +6,5 @@
 * [Установка Docker на ReSpeaker Core v2 на внешний носитель SD карта](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Установка-Docker-на-ReSpeaker-Core-v2-на-внешний-носитель-SD-карта)
 * [Docker перенос директории с образами и контейнерами на другой раздел](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Docker-перенос-директории-с-образами-и-контейнерами-на-другой-раздел)
 * [Автоматическое монтирование SD card](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Автоматическое-монтирование-SD-card)
-* []()
+* [Как расширить корневой раздел, если Debian стоит на SD карте](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Как-расширить-корневой-раздел,-если-Debian-стоит-на-SD-карте)
 * []()
