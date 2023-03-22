@@ -1,0 +1,172 @@
+> Важно! У ReSpeaker Core v2.0 образ с предустановленным debian 9.5. Rhasspy нельзя установить на Debian 9, можно установить на Debian 10, поэтому, если мы не хотим ставить Rhasspy в Docker, а хотим установить в Debian, то необходимо обновить с Debian 9 на Debian 10. Читаем инструкцию [Oбновление Debian 9 Stretch до Debian 10 Buster](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Oбновление-Debian-9-Stretch-до-Debian-10-Buster)
+
+Документация [Rhasspy Voice Assistant](https://rhasspy.readthedocs.io/en/latest/installation/#debian)
+
+
+Установка Rhasspy Voice Assistant на Debian 10
+```
+cd
+wget https://github.com/rhasspy/rhasspy/releases/download/v2.5.11/rhasspy_armhf.deb
+sudo apt install ~/rhasspy_armhf.deb
+```
+
+Если не установлен mosquitto, хотя он ставится вместе с пакетом rhasspy_armhf.deb, но если по какой-то причине mosquitto не установился, то ставим командой
+```
+sudo apt install mosquitto
+```
+
+Создаем конфиг для mosquitto.conf
+```
+sudo nano /etc/mosquitto/conf.d/mosquitto.conf
+```
+Добавялем
+```
+listener 1883
+allow_anonymous true
+```
+
+Запускаем mosquitto
+```
+sudo systemctl is-enabled mosquitto
+```
+
+Проверяем статус
+```
+sudo systemctl status mosquitto
+```
+Команды mosquitto
+
+Посмотреть статус mosquitto
+```
+sudo systemctl status mosquitto
+```
+
+Запустить mosquitto
+```
+sudo systemctl start mosquitto
+```
+Остановить mosquitto
+```
+sudo systemctl stop mosquitto
+```
+
+Перезапустить mosquitto
+```
+sudo systemctl restart mosquitto
+```
+---------------------------------------------------------------------------------------------
+
+Пробный запуск
+
+PATH="$PATH:/usr/sbin" rhasspy --profile ru
+
+---------------------------------------------------------------------------------------------
+Если запуск прошел успешно, то необходимо добавить в автозапуск. Создадим службу для запуска rhasspy
+
+Создадим файл-службу rhasspy.service
+```
+nano /etc/systemd/system/rhasspy.service
+```
+
+Добавим запись
+```
+[Unit]
+Description=Rhasspy Service
+After=network-online.target
+
+[Service]
+Type=simple
+User=respeaker
+Group=respeaker
+WorkingDirectory=/home/respeaker/.config/rhasspy/
+ExecStart=/bin/bash -lc '/usr/bin/rhasspy --profile ru 2>&1 | cat'
+
+StandardOutput=syslog
+StandardError=syslog
+SyslogIdentifier=rhasspy
+Restart=on-failure
+RestartSec=30
+
+[Install]
+WantedBy=multi-user.target
+```
+
+Назначаем владельца папке, укажем пользователя и группу respeaker
+```
+chown respeaker:respeaker /home/respeaker/.config/rhasspy
+```
+
+Активируем службу rhasspy.service
+```
+sudo systemctl --system enable rhasspy.service
+```
+
+Запустим службу rhasspy.service
+```
+sudo systemctl --system start rhasspy.service
+```
+
+Проверим статус службы rhasspy.service
+```
+sudo systemctl --system status rhasspy.service
+```
+
+Если служба rhasspy.service не запустилась, то выходим из учтной записи с правами root и запускаем от имени простого пользователя
+
+Экспортировать
+```
+export PATH=$PATH:/usr/local/sbin
+```
+
+Для справки
+
+> /sbin/usr/sbin и /usr/local/sbin по умолчанию не находятся в $PATHs обычных пользователей, потому что эти каталоги, как правило, содержат "опасные" исполняемые файлы. Такие вещи, как fdisk или deluser которые требуют прав администратора и могут нанести вред вашему компьютеру. По умолчанию они должны быть в root path, и вам root все равно нужно их запускать, поэтому было бы неплохо не добавлять их в $PATH обычного пользователя.
+
+Команды для управления службой rhasspy.service
+
+Заблокировать службу rhasspy.service
+```
+sudo systemctl --system disable rhasspy.service
+```
+
+Активировать службу rhasspy.service
+```
+sudo systemctl --system enable rhasspy.service
+```
+
+Запустить службу rhasspy.service
+```
+sudo systemctl --system start rhasspy.service
+```
+
+Остановить службу rhasspy.service
+```
+sudo systemctl --system stop rhasspy.service
+```
+
+Перезапустить службу rhasspy.service
+```
+sudo systemctl --system restart rhasspy.service
+```
+
+Посмотреть статус службы rhasspy.service
+```
+sudo systemctl --system status rhasspy.service
+```
+
+Перезапуск демона
+```
+systemctl daemon-reload
+```
+
+Если доступ к папкам запрещен, значит папкам присвоен другой пользователь, необходимо папкам присвоить пользователя respeaker и также добавить в группу respeaker
+
+Назначаем владельца папке, укажем пользователя и группу respeaker
+```
+chown respeaker:respeaker /home/respeaker/.config/rhasspy
+```
+
+
+
+
+
