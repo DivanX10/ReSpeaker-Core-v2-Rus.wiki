@@ -23,7 +23,7 @@ mraa-gpio list
 ![image](https://user-images.githubusercontent.com/64090632/226943092-58dee136-2ef8-4718-8102-7583351f04f9.png)
 
 
-Здесь почти все тоже самое как в официальной инструкции, но для работы Pixel Ring нужно установить pip install setuptools-scm
+Здесь почти все тоже самое как в официальной инструкции, но для работы Pixel Ring нужно установить `pip install setuptools-scm`
 
 ```
 git clone --depth 1 https://github.com/respeaker/pixel_ring.git
