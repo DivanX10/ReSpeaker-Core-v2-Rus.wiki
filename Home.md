@@ -13,7 +13,7 @@
 * [Установка драйвера для работы звуковой карты seeed 8mic voicecard](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Установка-драйвера-для-работы-звуковой-карты-seeed-8mic-voicecard)
 * [Установка Rhasspy Voice Assistant на Debian 10](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Установка-Rhasspy-Voice-Assistant-на-Debian-10)
 * [Какие голосовые ассистенты можно использовать?](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Какие-голосовые-ассистенты-можно-использовать)
-* []()
+* [Как настроить доступ по SFTP](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Как-настроить-доступ-по-SFTP)
 * []()
 
 
