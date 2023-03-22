@@ -3,7 +3,7 @@
 Документация [Rhasspy Voice Assistant](https://rhasspy.readthedocs.io/en/latest/installation/#debian)
 
 
-Установка Rhasspy Voice Assistant на Debian 10
+### Установка Rhasspy Voice Assistant на Debian 10
 ```
 cd
 wget https://github.com/rhasspy/rhasspy/releases/download/v2.5.11/rhasspy_armhf.deb
@@ -167,7 +167,7 @@ chown respeaker:respeaker /home/respeaker/.config/rhasspy
 ```
 
 ---------
-Возможные ошибки после установки
+### Возможные ошибки после установки
 
 При установке пакетов из файлов с помощью команды apt пакеты и их зависимости устанавливаются автоматически, но при успешном завершении установки выдается предупреждение:
 ```
@@ -188,4 +188,9 @@ sudo apt install ~/rhasspy_armhf.deb
 popd
 ```
 
+
+Если в Rhasspy микрофон работает некорректно, например может записать речь, но не распознает что мы говорим, то ставим пакет `portaudio19-dev`
+```
+sudo apt install portaudio19-dev
+```
 
