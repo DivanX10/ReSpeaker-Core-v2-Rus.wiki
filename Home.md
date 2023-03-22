@@ -11,5 +11,5 @@
 * [Как сменить пароль](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Как-сменить-пароль)
 * [Установка Pixel Ring (RGB светодиодное кольцо на плате)](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Установка-Pixel-Ring-(RGB-светодиодное-кольцо-на-плате))
 * [Установка драйвера для работы звуковой карты seeed 8mic voicecard](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Установка-драйвера-для-работы-звуковой-карты-seeed-8mic-voicecard)
-* []()
+* [Установка Rhasspy Voice Assistant на Debian 10](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Установка-Rhasspy-Voice-Assistant-на-Debian-10)
 * []()
