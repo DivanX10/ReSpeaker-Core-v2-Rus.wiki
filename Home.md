@@ -2,6 +2,7 @@
 
 
 * [Какой образ выбрать и что они означают](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Какой-образ-выбрать-и-что-они-означают)
+* [Как отформатировать установленный образ на внутренний носитель eMMC](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Как-отформатировать-установленный-образ-на-внутренний-носитель-eMMC)
 * [Oбновление Debian 9 Stretch до Debian 10 Buster](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Oбновление-Debian-9-Stretch-до-Debian-10-Buster)
 * [Установка Docker на ReSpeaker Core v2 на встроенный носитель eMMC](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Установка-Docker-на-ReSpeaker-Core-v2-на-встроенный-носитель-eMMC)
 * [Установка Docker на ReSpeaker Core v2 на внешний носитель SD карта](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Установка-Docker-на-ReSpeaker-Core-v2-на-внешний-носитель-SD-карта)
@@ -17,7 +18,6 @@
 * [Как настроить доступ по SFTP](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Как-настроить-доступ-по-SFTP)
 * [Проверка и воспроизведение записи речи](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Проверка-и-воспроизведение-записи-речи)
 * [3D модель корпуса для ReSpeaker Core v2.0](https://www.thingiverse.com/thing:5925329)
-* []()
 * []()
 
 
