@@ -46,3 +46,6 @@ python ~/pixel_ring/examples/respeaker_v2_pixel_ring.py
 sudo python3 -m pip install -U pip
 sudo python3 -m pip install -U setuptools
 ```
+
+### Источники
+[MRAA and UPM](https://github.com/respeaker/get_started_with_respeaker/blob/master/docs/ReSpeaker_Core_V2/mraa_upm.md)
