@@ -21,7 +21,7 @@
 * [Установка и настройка Music Player Daemon](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Установка-и-настройка-Music-Player-Daemon)
 * [Запускаем Home Assistant в Docker](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Запускаем-Home-Assistant-в-Docker)
 * [Запускаем Rhasspy в Docker](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Запускаем-Rhasspy-в-Docker)
-* []()
+* [Утилита настройки ReSpeaker V2](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Утилита-настройки-ReSpeaker-V2)
 * []()
 * []()
 * []()
