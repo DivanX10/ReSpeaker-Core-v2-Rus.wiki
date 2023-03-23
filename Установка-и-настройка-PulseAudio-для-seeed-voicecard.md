@@ -32,7 +32,7 @@ sudo cp pulse_config_6mic/seeed-voicecard.conf /usr/share/pulseaudio/alsa-mixer/
 sudo cp 91-seeedvoicecard.rules /etc/udev/rules.d/91-seeedvoicecard.rules
 ```
 
-2. Создадим профиль для pulse. [Подробнее читаем здесь](https://www.freedesktop.org/wiki/Software/PulseAudio/Backends/ALSA/Profiles/)
+2. Создадим профиль для pulse
 ```
 cd seeed-voicecard
 cd pulseaudio
@@ -95,3 +95,9 @@ pactl info
 ```
 ![image](https://user-images.githubusercontent.com/64090632/227382713-6259c74b-f813-42a2-9149-066951c8a1e6.png)
 
+
+
+### Источники
+* [seeed-voicecard](https://github.com/respeaker/seeed-voicecard)
+* [Troubleshooting tips audio](https://github.com/respeaker/respeakerd#3-troubleshooting-tips)
+* [Writing pulseaudio profiles](https://www.freedesktop.org/wiki/Software/PulseAudio/Backends/ALSA/Profiles/)
