@@ -34,9 +34,7 @@ sudo cp 91-seeedvoicecard.rules /etc/udev/rules.d/91-seeedvoicecard.rules
 
 2. Создадим профиль для pulse
 ```
-cd seeed-voicecard
-cd pulseaudio
-cd pulse_config_6mic
+cd seeed-voicecard/pulseaudio/pulse_config_6mic
 sudo cp seeed-voicecard.conf /usr/share/pulseaudio/alsa-mixer/profile-sets/
 ```
 
