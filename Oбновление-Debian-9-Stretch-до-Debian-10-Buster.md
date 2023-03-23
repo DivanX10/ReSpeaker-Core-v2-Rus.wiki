@@ -11,8 +11,14 @@ apt update && sudo apt upgrade -y && sudo apt autoremove -y
 ```
 
 Подключаем репозитории Debian 10 и обновляем пакеты. В файле /etc/apt/sources.list отключим стандартные репозитории Debian 9 (закомментируем строки) и подключим репозитории Debian 10: Как подключить стандартные репозитории Debian 10 Buster
+
+Сотрем все ссылки в sources.list
 ```
 echo -n > /etc/apt/sources.list
+```
+
+Откроем sources.list и добавим новые ссылки
+```
 nano /etc/apt/sources.list
 ```
 
