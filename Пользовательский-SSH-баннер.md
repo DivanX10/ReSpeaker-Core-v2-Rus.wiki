@@ -1,6 +1,6 @@
 При желании можно создать свой пользовательский SSH баннер в качестве приветствия. Создаем скрипт для установки пользовательского SSH баннера
 
-![image](https://user-images.githubusercontent.com/64090632/227386473-f50a306f-cda6-4194-b301-50229ee5acce.png)
+![image](https://user-images.githubusercontent.com/64090632/227387093-cb8e4ccd-2267-4486-aca2-d16212e02e7b.png)
 
 Заходим под пользователя root
 ```
