@@ -14,6 +14,12 @@ sudo apt-get update
 sudo apt-get install docker-ce
 ```
 
+Добавим текущего пользователя в группу docker
+```
+sudo groupadd docker
+sudo usermod -aG docker $USER
+```
+
 Настроим docker на использование драйвера файловой системы overlay 2
 
 Открываем daemon.json
@@ -38,11 +44,6 @@ sudo systemctl enable docker
 sudo systemctl restart docker
 ```
 
-Добавим текущего пользователя в группу docker
-```
-sudo groupadd docker
-sudo usermod -aG docker $USER
-```
 
 При желании можно установить Portainer
 ```
