@@ -7,7 +7,7 @@ lsb_release -a
 
 Выполним обновление всех доступных к обновлению пакетов из репозиториев Stretch
 ```
-apt-get update && apt-get upgrade -y
+apt update && sudo apt upgrade -y && sudo apt autoremove -y
 ```
 
 Подключаем репозитории Debian 10 и обновляем пакеты. В файле /etc/apt/sources.list отключим стандартные репозитории Debian 9 (закомментируем строки) и подключим репозитории Debian 10: Как подключить стандартные репозитории Debian 10 Buster
