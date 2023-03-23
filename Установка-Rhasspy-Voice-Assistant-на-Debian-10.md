@@ -111,7 +111,7 @@ sudo systemctl --system start rhasspy.service
 sudo systemctl --system status rhasspy.service
 ```
 
-Если служба rhasspy.service не запустилась, то выходим из учтной записи с правами root и запускаем от имени простого пользователя
+Если служба rhasspy.service не запустилась, то выходим из учётной записи с правами root и запускаем от имени простого пользователя
 
 Экспортировать
 ```
