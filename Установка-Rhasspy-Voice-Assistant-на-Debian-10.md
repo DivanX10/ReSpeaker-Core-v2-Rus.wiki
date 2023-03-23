@@ -7,12 +7,12 @@
 ```
 cd
 wget https://github.com/rhasspy/rhasspy/releases/download/v2.5.11/rhasspy_armhf.deb
-sudo apt install ~/rhasspy_armhf.deb
+sudo apt install -y ~/rhasspy_armhf.deb
 ```
 
 Если не установлен mosquitto, хотя он ставится вместе с пакетом rhasspy_armhf.deb, но если по какой-то причине mosquitto не установился, то ставим командой
 ```
-sudo apt install mosquitto
+sudo apt install -y mosquitto
 ```
 
 Создаем конфиг для mosquitto.conf
@@ -192,6 +192,6 @@ popd
 
 Если в Rhasspy микрофон работает некорректно, например может записать речь, но не распознает что мы говорим, то ставим пакет `portaudio19-dev`
 ```
-sudo apt install portaudio19-dev
+sudo apt install -y portaudio19-dev
 ```
 
