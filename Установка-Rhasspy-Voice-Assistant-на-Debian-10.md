@@ -7,7 +7,7 @@
 ```
 cd
 wget https://github.com/rhasspy/rhasspy/releases/download/v2.5.11/rhasspy_armhf.deb
-sudo apt install -y ~/rhasspy_armhf.deb
+sudo apt install ~/rhasspy_armhf.deb
 ```
 
 Если не установлен mosquitto, хотя он ставится вместе с пакетом rhasspy_armhf.deb, но если по какой-то причине mosquitto не установился, то ставим командой
