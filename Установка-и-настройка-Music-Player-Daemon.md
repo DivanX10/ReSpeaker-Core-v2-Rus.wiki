@@ -44,12 +44,8 @@ decoder {
 }
 
 audio_output {
-  type				"alsa"
-  name				"My ALSA Device"
-  device			"hw:0,1"
-  mixer_type			"software"
-  mixer_control			"Master"
-  mixer_device			"default"
+  type			"pulse"
+  name			"SeeedVoicecard"
 }
 
 ```
