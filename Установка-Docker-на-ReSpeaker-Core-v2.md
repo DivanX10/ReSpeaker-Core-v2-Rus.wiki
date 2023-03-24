@@ -47,6 +47,10 @@ sudo systemctl status docker
 sudo systemctl start docker
 ```
 
+Посмотреть информацию о docker
+```
+docker info
+```
 
 При желании можно установить Portainer
 ```
