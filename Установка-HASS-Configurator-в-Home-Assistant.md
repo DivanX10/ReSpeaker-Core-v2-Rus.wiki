@@ -6,6 +6,8 @@ HASS-конфигуратор - это небольшое веб-приложе�
 
 В Docker Portainer откройте Stack и добавьте следующее
 
+![image](https://user-images.githubusercontent.com/64090632/227571132-ae201305-6adf-43e4-9e07-0585294515b8.png)
+
 ```
 version: "3.8"
 services:
