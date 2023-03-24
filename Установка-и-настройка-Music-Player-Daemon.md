@@ -1,8 +1,10 @@
+### Установка
 Установить пакет mpd
 ```
 sudo apt install -y mpd
 ```
 
+### Настройка
 Сделаем копию mpd.conf
 ```
 mkdir -p /home/backup/mpd
@@ -52,18 +54,32 @@ audio_output {
 
 ```
 
+### Команды
 
----------------
-Если решили удалить MPD
+Запустить MPD
+```
+systemctl start mpd
+```
+Остановить MPD
+```
+systemctl stop mpd
+```
+Перезапустить MPD
+```
+systemctl restart mpd
+```
+Посмотреть статус MPD
+```
+systemctl status mpd
+```
+
+
+### Если решили удалить MPD
 
 Удалить пакет mpd
 ```
 sudo apt remove mpd
 sudo apt autoclean && sudo apt autoremove
 ```
-
-
-
-
 
 
