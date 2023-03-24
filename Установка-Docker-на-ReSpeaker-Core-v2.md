@@ -21,7 +21,7 @@ sudo usermod -aG docker $USER
 ```
 
 Настроим docker на использование драйвера файловой системы overlay 2.
-> Если нужно включить экспериментальный режим, то добавляем строчку `"experimental": true`. Подробнее смотрим ниже. Это может понадобиться для установки [Rhasspy](https://rhasspy.readthedocs.io/en/latest/installation/#docker) в docker
+> Если нужно включить экспериментальный режим, то в строчке experimental указываем `true`. По умолчанию экспериментальный режим выключен `false`. Это может понадобиться для установки [Rhasspy](https://rhasspy.readthedocs.io/en/latest/installation/#docker) в docker
 
 Открываем daemon.json
 ```
@@ -31,7 +31,8 @@ sudo nano /etc/docker/daemon.json
 Добавляем запись в daemon.json
 ```
 {
-  "storage-driver": "overlay2"
+  "storage-driver": "overlay2",
+  "experimental": false
 }
 ```
 
@@ -52,26 +53,15 @@ sudo systemctl start docker
 
 ### Справочная информация
 
-Чтобы включить экспериментальный режим, нужно в daemon.json добавить строчку `"experimental": true`
-![image](https://user-images.githubusercontent.com/64090632/227395507-efa10557-8549-43c2-8f31-2daaef52c063.png)
-
-```
-{
-  "storage-driver": "overlay2",
-  "experimental": true
-}
-```
-
-Перезапускаем службу docker
-```
-sudo systemctl start docker
-```
-
-Посмотреть информацию, включен ли экспериментальный режим. В списке должно быть `Experimental: true`
+Увидеть статус экспериментального режима можно командой
 
 ```
 docker info
 ```
+
+![image](https://user-images.githubusercontent.com/64090632/227395507-efa10557-8549-43c2-8f31-2daaef52c063.png)
+
+
 
 При желании можно установить Portainer
 ```
