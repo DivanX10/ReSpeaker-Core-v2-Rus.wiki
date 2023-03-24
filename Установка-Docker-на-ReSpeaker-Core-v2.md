@@ -37,9 +37,14 @@ sudo nano /etc/docker/daemon.json
 sudo systemctl enable docker
 ```
 
-Перезапустим для запуска новой конфигурации
+Проверим статус docker
 ```
-sudo systemctl restart docker
+sudo systemctl status docker
+```
+
+Если docker не запущен, то запускаем командой
+```
+sudo systemctl start docker
 ```
 
 
