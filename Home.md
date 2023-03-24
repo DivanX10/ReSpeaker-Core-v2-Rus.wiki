@@ -24,7 +24,11 @@
 * [Утилита настройки ReSpeaker V2](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Утилита-настройки-ReSpeaker-V2)
 * [Пользовательский SSH баннер](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Пользовательский-SSH-баннер)
 * [Подключение к WiFi](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Подключение-к-WiFi)
+* [Установка HASS Configurator в Home Assistant](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Установка-HASS-Configurator-в-Home-Assistant)
 * []()
+* []()
+* []()
+
 
 
 
