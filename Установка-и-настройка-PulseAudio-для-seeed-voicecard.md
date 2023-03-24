@@ -5,7 +5,7 @@
 ```
 git clone https://github.com/respeaker/seeed-voicecard
 cd seeed-voicecard
-sudo ./ubuntu-prerequisite.sh
+sudo ./install.sh
 sudo reboot
 ```
 
