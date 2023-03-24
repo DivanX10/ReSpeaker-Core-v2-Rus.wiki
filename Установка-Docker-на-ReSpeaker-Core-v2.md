@@ -9,8 +9,7 @@ sudo add-apt-repository "deb [arch=armhf] https://download.docker.com/linux/rasp
 
 Установим пакет docker-ce
 ```
-sudo apt-get update
-sudo apt-get install docker-ce
+sudo apt-get update && apt-get install -y docker-ce
 ```
 
 Добавим текущего пользователя в группу docker
