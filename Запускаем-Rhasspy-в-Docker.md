@@ -8,17 +8,16 @@
 version: "3.8"
 services:
   rhasspy:
-    image: rhasspy/rhasspy
+    image: rhasspy/rhasspy:2.5.11
     container_name: rhasspy
-    privileged: true
     network_mode: bridge
-    restart: always
+    restart: unless-stopped
     ports:
       - 12101:12101
     devices:
       - /dev/snd:/dev/snd
     volumes:
-      - /home/docker/rhasspy/profiles:/profiles
       - /etc/localtime:/etc/localtime:ro
+      - /home/docker/rhasspy/profiles:/profiles
     command: --user-profiles /profiles --profile ru
 ```
