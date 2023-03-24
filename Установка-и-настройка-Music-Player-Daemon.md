@@ -78,4 +78,9 @@ sudo apt remove mpd
 sudo apt autoclean && sudo apt autoremove
 ```
 
+или удалить конфигурацию mpd, данные и все его зависимости
+```
+sudo apt-get -y autoremove --purge mpd
+```
+
 
