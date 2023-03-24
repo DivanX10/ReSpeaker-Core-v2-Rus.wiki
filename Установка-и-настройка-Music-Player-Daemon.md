@@ -46,6 +46,9 @@ decoder {
 audio_output {
   type			"pulse"
   name			"SeeedVoicecard"
+  mixer_type		"software"
+  mixer_control		"Master"
+  mixer_device		"default"
 }
 
 ```
