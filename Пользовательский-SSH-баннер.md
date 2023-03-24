@@ -2,7 +2,7 @@
 
 ![image](https://user-images.githubusercontent.com/64090632/227387093-cb8e4ccd-2267-4486-aca2-d16212e02e7b.png)
 
-Заходим под пользователя root
+Заходим под пользователем root
 ```
 su root
 ```
