@@ -10,18 +10,19 @@ version: "3.8"
 services:
   homeassistant:
     container_name: home-assistant
-    restart: unless-stopped
     image: homeassistant/home-assistant:stable
     privileged: true
     network_mode: bridge
+    restart: unless-stopped
     ports:
       - 8123:8123
     devices:
       - /dev/ttyACM0:/dev/ttyACM0
     volumes:
+      - /etc/localtime:/etc/localtime:ro
       - /home/docker/homeassistant/config:/config
       - /home/docker/homeassistant/media:/media
-      - /etc/localtime:/etc/localtime:ro
+      - /root/.ssh:/root/.ssh
     environment:
       - TZ=Europe/Moscow
 ```
