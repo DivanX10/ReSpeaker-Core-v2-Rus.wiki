@@ -70,7 +70,7 @@ ATTR{id}=="seeed8micvoicec",ATTR{number}=="1",ENV{PULSE_PROFILE_SET}="seeed-voic
 
 Посмотрим атрибуты найденного устройства в формате ключа правил udev
 ```
-udevadm info -a -p /sys/class/sound/card0/ # or udevadm info -a -p /sys/class/sound/card1/
+udevadm info -a -p /sys/class/sound/card0/
 ```
 
 ![image](https://user-images.githubusercontent.com/64090632/227382221-a427bc2b-e247-465b-8d7f-5b2e5787f9b1.png)
