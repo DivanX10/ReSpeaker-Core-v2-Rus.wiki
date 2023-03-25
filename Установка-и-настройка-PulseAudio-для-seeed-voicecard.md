@@ -96,7 +96,7 @@ pulseaudio -k && pulseaudio --start
 
 7. Проверим настройки
 ```
-pactl info
+sudo pactl info
 ```
 ![image](https://user-images.githubusercontent.com/64090632/227382713-6259c74b-f813-42a2-9149-066951c8a1e6.png)
 
