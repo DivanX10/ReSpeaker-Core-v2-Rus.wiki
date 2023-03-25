@@ -21,7 +21,7 @@ sudo apt install -y pulseaudio
 ```
 git clone https://github.com/respeaker/seeed-voicecard
 cd seeed-voicecard/pulseaudio
-sudo cp pulse_config_6mic/seeed-voicecard.conf /usr/share/pulseaudio/alsa-mixer/profile-sets/seeed-voicecard-8mic.conf
+sudo cp ~/seeed-voicecard/pulseaudio/pulse_config_6mic/seeed-voicecard.conf /usr/share/pulseaudio/alsa-mixer/profile-sets/seeed-voicecard-8mic.conf
 ```
 
 3. Добавим seeed8micvoicec в правило `udev`
