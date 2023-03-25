@@ -52,8 +52,9 @@ sudo cp ~/seeed-voicecard/pulseaudio/pulse_config_6mic/seeed-voicecard.conf /usr
 sudo nano /lib/udev/rules.d/90-pulseaudio.rules
 ```
 
-Находим 87 строку, а именно перед GOTO="pulseaudio_end" добавляем
+Находим 87 строку, а именно # Lenovo 3000 Y410, эта строчка как раз перед GOTO="pulseaudio_end" и добавляем
 ```
+#Seeed Voicecard
 ATTR{id}=="seeed8micvoicec",ATTR{number}=="1",ENV{PULSE_PROFILE_SET}="seeed-voicecard.conf"
 ```
 
