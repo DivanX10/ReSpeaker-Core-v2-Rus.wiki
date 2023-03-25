@@ -79,8 +79,8 @@ udevadm info -a -p /sys/class/sound/card0/
 
 4. Скопируем с заменой файлы config `default.pa` and `daemon.conf`
 ```
-sudo cp pulse_config_6mic/default.pa /etc/pulse/
-sudo cp pulse_config_6mic/daemon.conf /etc/pulse/
+sudo cp ~/seeed-voicecard/pulseaudio/pulse_config_6mic/default.pa /etc/pulse/
+sudo cp ~/seeed-voicecard/pulseaudio/pulse_config_6mic/daemon.conf /etc/pulse/
 ```
 
 5. Перезагружаем
