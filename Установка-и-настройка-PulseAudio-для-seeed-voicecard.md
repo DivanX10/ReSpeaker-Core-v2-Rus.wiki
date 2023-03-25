@@ -17,10 +17,17 @@ sudo reboot
 sudo apt install -y pulseaudio
 ```
 
-2. Скопируем профиль seeed-voicecard для PulseAudio
+> У вас предварительно должен быть загружен дистрибутив `seeed-voicecard-master`
+
+Перейти в домашний каталог пользователя и загрузить файл можно командой
+
 ```
-git clone https://github.com/respeaker/seeed-voicecard
-cd seeed-voicecard/pulseaudio
+cd && git clone https://github.com/respeaker/seeed-voicecard
+```
+
+2. Скопируем профиль seeed-voicecard для PulseAudio
+
+```
 sudo cp ~/seeed-voicecard/pulseaudio/pulse_config_6mic/seeed-voicecard.conf /usr/share/pulseaudio/alsa-mixer/profile-sets/seeed-voicecard-8mic.conf
 ```
 
@@ -29,14 +36,12 @@ sudo cp ~/seeed-voicecard/pulseaudio/pulse_config_6mic/seeed-voicecard.conf /usr
 > Во время запуска системы, при обнаружении карты "seeed8micvoicec", в базе данных udev будет установлена переменная PULSE_PROFILE_SET, и PulseAudio будет вынуждена использовать "seeed-voicecard-8mic.conf".
 
 ```
-cd seeed-voicecard/pulseaudio/
-sudo cp 91-seeedvoicecard.rules /etc/udev/rules.d/91-seeedvoicecard.rules
+sudo cp ~/seeed-voicecard/pulseaudio/91-seeedvoicecard.rules /etc/udev/rules.d/91-seeedvoicecard.rules
 ```
 
 2. Создадим профиль для pulse
 ```
-cd seeed-voicecard/pulseaudio/pulse_config_6mic
-sudo cp seeed-voicecard.conf /usr/share/pulseaudio/alsa-mixer/profile-sets/
+sudo cp ~/seeed-voicecard/pulseaudio/pulse_config_6mic/seeed-voicecard.conf /usr/share/pulseaudio/alsa-mixer/profile-sets/
 ```
 
 3. Отредактируем правило `udev`
@@ -54,7 +59,7 @@ ATTR{id}=="seeed8micvoicec",ATTR{number}=="1",ENV{PULSE_PROFILE_SET}="seeed-voic
 
 Должно выглядеть так
 ```
-GOTO="pulseaudio_end" ATTR{id}=="seeed8micvoicec",ATTR{number}=="1",ENV{PULSE_PROFILE_SET}="seeed-voicecard.conf"
+ATTR{id}=="seeed8micvoicec",ATTR{number}=="1",ENV{PULSE_PROFILE_SET}="seeed-voicecard.conf"
 ```
 ![image](https://user-images.githubusercontent.com/64090632/227381915-db14f261-f629-4576-a7f3-1c221fdbe6ef.png)
 
