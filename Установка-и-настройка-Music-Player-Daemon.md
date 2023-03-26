@@ -10,6 +10,17 @@ sudo apt install -y mpd
 mkdir -p /home/backup/mpd
 cp /etc/mpd.conf /home/backup/mpd
 ```
+
+Создадим папку /home/mpd
+```
+mkdir -p /home/mpd
+```
+
+Создадим файлы: music, playlists, tag_cache, pid, state, sticker.sql
+```
+touch /home/mpd/music /home/mpd/playlists /home/mpd/tag_cache /home/mpd/pid /home/mpd/state /home/mpd/sticker.sql
+```
+
 Удалим все содержимое в mpd.conf
 ```
 echo > /etc/mpd.conf
@@ -19,7 +30,6 @@ echo > /etc/mpd.conf
 ```
 nano /etc/mpd.conf
 ```
-
 
 Мой рабочий конфиг для работы MPD
 ```
