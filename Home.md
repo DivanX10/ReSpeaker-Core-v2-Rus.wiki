@@ -64,6 +64,15 @@
 
 
 <details>
+  <summary>Облачные голосовые системы</summary>
+  
+
+[Google Assistant](https://medium.com/google-cloud/how-to-build-your-own-smart-speaker-google-assistant-google-cloud-actions-on-google-and-eec1169d9435)
+  
+</details>
+
+
+<details>
   <summary>Home Assistant</summary>
   
 
@@ -82,4 +91,8 @@
 * [3D модель корпуса для ReSpeaker Core v2.0](https://www.thingiverse.com/thing:5925329)
   
 </details>
+
+
+
+
 
