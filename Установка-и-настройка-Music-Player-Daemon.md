@@ -11,12 +11,12 @@ mkdir -p /home/backup/mpd
 cp /etc/mpd.conf /home/backup/mpd
 ```
 
-Создадим папку /home/mpd
+Создадим папки: music, playlists
 ```
-mkdir -p /home/mpd
+mkdir -p /home/mpd/music /home/mpd/playlists
 ```
 
-Создадим файлы: music, playlists, tag_cache, pid, state, sticker.sql
+Создадим файлы: tag_cache, pid, state, sticker.sql
 ```
 touch /home/mpd/music /home/mpd/playlists /home/mpd/tag_cache /home/mpd/pid /home/mpd/state /home/mpd/sticker.sql
 ```
