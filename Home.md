@@ -26,6 +26,8 @@
 * [Подключение к WiFi](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Подключение-к-WiFi)
 * [Установка HASS Configurator в Home Assistant](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Установка-HASS-Configurator-в-Home-Assistant)
 * [Как использовать кнопку на плате](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Как-использовать-кнопку-на-плате)
+* [Как установить Python 3.10 на Debian 9 или 10](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Как-установить-Python-3.10-на-Debian-9-или-10)
+* []()
 * []()
 * []()
 
