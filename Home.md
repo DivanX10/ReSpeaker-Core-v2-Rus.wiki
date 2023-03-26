@@ -15,7 +15,6 @@
 * [Утилита настройки ReSpeaker V2](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Утилита-настройки-ReSpeaker-V2)
 * [Пользовательский SSH баннер](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Пользовательский-SSH-баннер)
 * [Подключение к WiFi](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Подключение-к-WiFi)
-* [Как установить Python 3.10 на Debian 9 или 10](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Как-установить-Python-3.10-на-Debian-9-или-10)
 
   
 </details>
