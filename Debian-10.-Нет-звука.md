@@ -27,3 +27,5 @@ Cookie: e577:8e7e
 ```
 
 Если звуковая карта не работает, то в строке Default Sink: будет null.auto
+
+Для того, чтобы исправить это, скачайте к себе архив [Debian 9. Audio.zip](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/blob/main/files/Debian%209.%20Audio.zip), а после в Debian 10, на ReSpeaker удалите все папки аналогично тем, что находится в архиве. После этого копируем файлы из архива в Debian 10 и перезагружаемся. Звуковая карта должна появиться
