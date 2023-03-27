@@ -191,6 +191,17 @@ pip install PyAudio
 sudo apt install -y portaudio19-dev
 ```
 
+Можно установить все пакеты для работы микрофона и аудио
+```
+sudo apt update && sudo apt install espeak ffmpeg libespeak1 portaudio19-dev
+```
+
+и установить эти пакеты
+```
+pip install wheel pyttsx3 PyAudio
+```
+
+
 Если служба rhasspy.service не запустилась, то выходим из учётной записи с правами root и запускаем от имени простого пользователя
 
 Экспортировать
