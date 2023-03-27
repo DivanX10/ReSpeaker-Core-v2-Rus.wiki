@@ -57,7 +57,7 @@ ATTR{id}=="seeed8micvoicec",ATTR{number}=="1",ENV{PULSE_PROFILE_SET}="seeed-voic
 ```
 ATTR{id}=="seeed8micvoicec",ATTR{number}=="1",ENV{PULSE_PROFILE_SET}="seeed-voicecard.conf"
 ```
-![image](https://user-images.githubusercontent.com/64090632/227381915-db14f261-f629-4576-a7f3-1c221fdbe6ef.png)
+![image](https://user-images.githubusercontent.com/64090632/227824911-55058253-b379-4df8-b96f-2d29f486b1fb.png)
 
 
 > Udevadm info начинается с устройства, указанного в devpath, а затем проходит вверх по цепочке родительских устройств. Он выводит для каждого
