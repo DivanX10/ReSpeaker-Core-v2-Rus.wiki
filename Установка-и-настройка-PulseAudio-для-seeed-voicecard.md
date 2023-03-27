@@ -28,7 +28,7 @@ cd && git clone https://github.com/respeaker/seeed-voicecard
 2. Скопируем профиль seeed-voicecard для PulseAudio
 
 ```
-sudo cp ~/seeed-voicecard/pulseaudio/pulse_config_6mic/seeed-voicecard.conf /usr/share/pulseaudio/alsa-mixer/profile-sets/seeed-voicecard-8mic.conf
+sudo cp ~/seeed-voicecard/pulseaudio/pulse_config_6mic/seeed-voicecard.conf /usr/share/pulseaudio/alsa-mixer/profile-sets/seeed-voicecard.conf
 ```
 
 3. Добавим seeed8micvoicec в правило `udev`
@@ -39,12 +39,7 @@ sudo cp ~/seeed-voicecard/pulseaudio/pulse_config_6mic/seeed-voicecard.conf /usr
 sudo cp ~/seeed-voicecard/pulseaudio/91-seeedvoicecard.rules /etc/udev/rules.d/91-seeedvoicecard.rules
 ```
 
-2. Создадим профиль для pulse
-```
-sudo cp ~/seeed-voicecard/pulseaudio/pulse_config_6mic/seeed-voicecard.conf /usr/share/pulseaudio/alsa-mixer/profile-sets/
-```
-
-3. Отредактируем правило `udev`
+4. Отредактируем правило `udev`
 > Во время запуска системы, при обнаружении карты "seeed8micvoicec", в базе данных udev будет установлена переменная PULSE_PROFILE_SET, и PulseAudio будет вынуждена использовать "seeed-voicecard.conf".
 
 Открываем файл 90-pulseaudio.rules
@@ -77,24 +72,24 @@ udevadm info -a -p /sys/class/sound/card0/
 
 
 
-4. Скопируем с заменой файлы config `default.pa` and `daemon.conf`
+5. Скопируем с заменой файлы config `default.pa` and `daemon.conf`
 ```
 sudo cp ~/seeed-voicecard/pulseaudio/pulse_config_6mic/default.pa /etc/pulse/
 sudo cp ~/seeed-voicecard/pulseaudio/pulse_config_6mic/daemon.conf /etc/pulse/
 ```
 
-5. Перезагружаем
+6. Перезагружаем
 ```
 sudo reboot
 ```
 
-6. Запустим PulseAudio
+7. Запустим PulseAudio
 
 ```
 pulseaudio -k && pulseaudio --start
 ```
 
-7. Проверим настройки
+8. Проверим настройки
 ```
 sudo pactl info
 ```
