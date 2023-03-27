@@ -181,7 +181,12 @@ chown respeaker:respeaker /home/respeaker/.config/rhasspy
 ```
 
 
-Если в Rhasspy микрофон работает некорректно, например может записать речь, но не распознает что мы говорим, то ставим пакет `portaudio19-dev`
+Если в Rhasspy микрофон работает некорректно, например может записать речь, но не распознает что мы говорим, то ставим пакет `PyAudio`
+```
+pip install PyAudio
+```
+
+Если в Rhasspy звук не выводится, а звуковая карта точно работает, то ставим пакет `portaudio19-dev`
 ```
 sudo apt install -y portaudio19-dev
 ```
