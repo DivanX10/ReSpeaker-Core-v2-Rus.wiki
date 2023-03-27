@@ -25,6 +25,8 @@
 * [Установка и настройка PulseAudio для seeed voicecard](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Установка-и-настройка-PulseAudio-для-seeed-voicecard)
 * [Проверка и воспроизведение записи речи](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Проверка-и-воспроизведение-записи-речи)
 * [Установка и настройка Music Player Daemon](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Установка-и-настройка-Music-Player-Daemon)
+* [Debian 10. Нет звука](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Debian-10.-Нет-звука)
+
   
 </details>
 
