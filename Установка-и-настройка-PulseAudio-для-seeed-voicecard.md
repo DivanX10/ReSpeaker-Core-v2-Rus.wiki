@@ -1,11 +1,14 @@
 
-После обновления Debian 9 на Debian 10 у нас может перестать работать звуковая карта. Микрофон работает, а звука из динамика нет. Для устранения проблемы, необходимо установить звуковой драйвер. Установка драйвера для работы звуковой карты seeed-8mic-voicecard по [официальной документации](https://github.com/respeaker/seeed-voicecard)
+После обновления Debian 9 на Debian 10 у нас может перестать работать звуковая карта. Микрофон работает, а звука из динамика нет. Для устранения проблемы можно прибегнуть к двум вариантам:
+
+1) Настроить как описано в документации ниже. Этот способ не дает 100% гарантии, что заработает. У меня иногда то удавалось заставить работать звуцковую карту, то нет, так что 50 на 50.
+2) [Этот способ с полной заменой файлов и вариант рабочий](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Debian-10.-Нет-звука)
 
 ### Установка драйвера с помощью скрипта
 ```
 git clone https://github.com/respeaker/seeed-voicecard
 cd seeed-voicecard
-sudo ./install.sh
+sudo ./ubuntu-prerequisite.sh
 sudo reboot
 ```
 
@@ -98,6 +101,6 @@ sudo pactl info
 
 
 ### Источники
-* [seeed-voicecard](https://github.com/respeaker/seeed-voicecard)
+* [Драйвера для работы звуковой карты seeed-8mic-voicecard](https://github.com/respeaker/seeed-voicecard)
 * [Troubleshooting tips audio](https://github.com/respeaker/respeakerd#3-troubleshooting-tips)
 * [Writing pulseaudio profiles](https://www.freedesktop.org/wiki/Software/PulseAudio/Backends/ALSA/Profiles/)
