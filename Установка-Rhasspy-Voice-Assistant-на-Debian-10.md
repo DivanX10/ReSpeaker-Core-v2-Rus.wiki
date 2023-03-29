@@ -19,7 +19,8 @@ sudo apt install -y mosquitto
 ```
 sudo nano /etc/mosquitto/conf.d/mosquitto.conf
 ```
-Добавялем
+
+Добавляем
 ```
 listener 1883
 allow_anonymous true
