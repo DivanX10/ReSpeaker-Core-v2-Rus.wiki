@@ -59,6 +59,7 @@
   
 * [Какие голосовые ассистенты можно использовать](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Какие-голосовые-ассистенты-можно-использовать)
 * [Установка Rhasspy Voice Assistant на Debian 10](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Установка-Rhasspy-Voice-Assistant-на-Debian-10)
+* [Установка Rhasspy Voice Assistant на Debian 11](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Установка-Rhasspy-Voice-Assistant-на-Debian-11)
 * [Запускаем Rhasspy в Docker](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Запускаем-Rhasspy-в-Docker)
   
 </details>
