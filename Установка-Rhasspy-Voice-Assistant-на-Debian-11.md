@@ -23,14 +23,10 @@ sudo dpkg --build tmp rhasspy_armhf.deb
 
 Перед установкой Rhasspy установим пакеты, без которых Rhasspy не запустится и будет ругаться
 
-Установим пакеты jq, sox, python-espeak
+Установим пакеты 
 ```
-pip install jq sox python-espeak
-```
-
-Установим пакеты libatlas3-base, libopenblas-base, supervisor, mosquitto
-```
-sudo apt install -y libatlas3-base libopenblas-base supervisor mosquitto
+pip install jq sox python-espeak PyAudio
+sudo apt install -y libatlas3-base libopenblas-base supervisor mosquitto portaudio19-dev
 ```
 
 Устанавливаем Rhasspy
