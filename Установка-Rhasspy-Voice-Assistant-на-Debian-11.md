@@ -29,6 +29,11 @@ pip install jq sox python-espeak PyAudio
 sudo apt install -y libatlas3-base libopenblas-base supervisor mosquitto portaudio19-dev
 ```
 
+Если возникают ошибки при установки пакетов
+```
+apt --fix-broken install
+```
+
 Устанавливаем Rhasspy
 ```
 sudo dpkg -i ./rhasspy_armhf.deb
