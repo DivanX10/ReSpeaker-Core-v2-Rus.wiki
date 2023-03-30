@@ -43,7 +43,7 @@ rustc: 1.41.1
 
 ### Установка Home Assistant
 
-Устанавливаем Home Assistant в виртуальную среду python по этой инструкции, но с некоторыми нюансами. Можете просто почитать доку для понимания, но мы будет ставить иначе. (https://www.home-assistant.io/installation/raspberrypi/#create-the-virtual-environment). 
+Устанавливаем Home Assistant в виртуальную среду python по этой [инструкции](https://www.home-assistant.io/installation/raspberrypi/#create-the-virtual-environment), но с некоторыми нюансами. Можете просто почитать доку для понимания, но мы будет ставить иначе.
 
 Обновим систему
 ```
@@ -55,17 +55,39 @@ sudo apt update && apt upgrade -y
 sudo apt-get install -y python3 python3-dev python3-venv python3-pip bluez libffi-dev libssl-dev libjpeg-dev zlib1g-dev autoconf build-essential libopenjp2-7 libtiff5 libturbojpeg0-dev tzdata
 ```
 
+Cоздаем локального пользователя homeassistant для работы Home Assistant Core.
 ```
 sudo useradd -rm homeassistant -G dialout,gpio,i2c
 ```
 
-Создадим папку `homeassistant` в папке srv
+Создаем папку `homeassistant` в папке srv
 ```
 sudo mkdir /srv/homeassistant
 ```
-Назначим папке пользователя `homeassistant`
+Установим пароль пользователю homeassistant
 ```
-sudo chown homeassistant:homeassistant /home/homeassistant
+passwd homeassistant
 ```
 
+Назначаем папке пользователя `homeassistant`
+```
+sudo chown homeassistant:homeassistant /srv/homeassistant
+```
 
+Создаем виртуальное окружение для Home Assistant Core, для этого переключимся на пользователя homeassistant, а после устанавливаем Home Assistant
+> Обратите внимание, что я использую `python3.9 -m venv .`. это связано с тем, что в Debian 10 по умолчанию установлен python 3.7 и если мы запустим python3 -m venv ., то мы запустим виртуальное окружение с той версией python, которая установлена в Debian 10, а это python 3.7 и мы не сможем запустить Home Assistant, так как будем получать предупреждение о том, что необходимо использовать python не ниже python 3.8. Ставить python 3.10 не стоит, так как у нас последняя версия Home Assistant не запустится из-за отсутствующего пакета `rustc: 1.48` в Debian 10
+
+```
+sudo -u homeassistant -H -s
+cd /srv/homeassistant
+python3.9 -m venv .
+source bin/activate
+python3 -m pip install wheel
+```
+
+Если во время запуска возникли проблемы с установкой, то вероятно не установились пакеты, нужно смотреть требования пакетов в архиве Home Assistant. Скачаем [архив Home Assistant](https://github.com/home-assistant/core/tags) с нужной версией, открываем архив, находим файл `requirements.txt ` где указаны необходимые пакеты для работы
+
+После успешной установки Home Assistant запустим в ручном режиме
+```
+hass
+```
