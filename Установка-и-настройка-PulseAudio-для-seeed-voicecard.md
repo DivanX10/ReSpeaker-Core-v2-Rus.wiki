@@ -53,14 +53,17 @@ sudo nano /lib/udev/rules.d/90-pulseaudio.rules
 Находим 87 строку, а именно # Lenovo 3000 Y410, эта строчка как раз перед GOTO="pulseaudio_end" и добавляем
 ```
 #Seeed Voicecard
-ATTR{id}=="seeed8micvoicec",ATTR{number}=="1",ENV{PULSE_PROFILE_SET}="seeed-voicecard.conf"
+ATTR{id}=="seeed8micvoicec",ATTR{number}=="0",ENV{PULSE_PROFILE_SET}="seeed-voicecard.conf"
 ```
 
 Должно выглядеть так
 ```
-ATTR{id}=="seeed8micvoicec",ATTR{number}=="1",ENV{PULSE_PROFILE_SET}="seeed-voicecard.conf"
+ATTR{id}=="seeed8micvoicec",ATTR{number}=="0",ENV{PULSE_PROFILE_SET}="seeed-voicecard.conf"
+
 ```
-![image](https://user-images.githubusercontent.com/64090632/227824911-55058253-b379-4df8-b96f-2d29f486b1fb.png)
+
+![image](https://user-images.githubusercontent.com/64090632/228887029-583dc123-7bbf-4165-8ff9-249e684b5329.png)
+
 
 
 > Udevadm info начинается с устройства, указанного в devpath, а затем проходит вверх по цепочке родительских устройств. Он выводит для каждого
