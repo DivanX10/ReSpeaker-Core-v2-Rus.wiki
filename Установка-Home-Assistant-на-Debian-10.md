@@ -43,7 +43,21 @@ rustc: 1.41.1
 
 ### Установка Home Assistant
 
-Перед установкой Home Assistant необходимо установить python 3.9. Читаем Установка python 3.9
+Устанавливаем Home Assistant в виртуальную среду python по этой инструкции, но с некоторыми нюансами. Можете просто почитать доку для понимания, но мы будет ставить иначе. (https://www.home-assistant.io/installation/raspberrypi/#create-the-virtual-environment). 
+
+Обновим систему
+```
+sudo apt update && apt upgrade -y
+```
+
+Перед установкой Home Assistant необходимо установить python 3.9. Читаем Установка python 3.9. Поставим необходимые библиотеки
+```
+sudo apt-get install -y python3 python3-dev python3-venv python3-pip bluez libffi-dev libssl-dev libjpeg-dev zlib1g-dev autoconf build-essential libopenjp2-7 libtiff5 libturbojpeg0-dev tzdata
+```
+
+```
+sudo useradd -rm homeassistant -G dialout,gpio,i2c
+```
 
 Создадим папку `homeassistant` в папке srv
 ```
