@@ -12,6 +12,7 @@
 * [Как расширить корневой раздел, если Debian стоит на SD карте](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Как-расширить-корневой-раздел,-если-Debian-стоит-на-SD-карте)
 * [Как сменить пароль](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Как-сменить-пароль)
 * [Как настроить доступ по SFTP](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Как-настроить-доступ-по-SFTP)
+* [Как установить Python 3.9 на Debian 10](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Как-установить-Python-3.9-на-Debian-10)
 * [Утилита настройки ReSpeaker V2](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Утилита-настройки-ReSpeaker-V2)
 * [Пользовательский SSH баннер](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Пользовательский-SSH-баннер)
 * [Подключение к WiFi](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Подключение-к-WiFi)
