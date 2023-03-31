@@ -3,7 +3,7 @@
 
 Обновим пакеты 
 ```
-sudo apt update && sudo apt upgrade
+sudo apt update && sudo apt upgrade -y
 ```
 
 Установим необходимые зависимости, чтобы иметь возможность собирать Python 3.9 из исходного кода.
