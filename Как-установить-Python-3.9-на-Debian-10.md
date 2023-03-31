@@ -39,7 +39,7 @@ nproc
 make -j 4
 ```
 
-Когда make будет завершена, продолжим установку Python 3.10 на Debian
+Когда make будет завершена, продолжим установку Python 3.9
 ```
 sudo make altinstall
 ```
