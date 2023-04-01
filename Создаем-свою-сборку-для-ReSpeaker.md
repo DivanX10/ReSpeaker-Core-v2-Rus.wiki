@@ -152,6 +152,7 @@ cd /home/respeaker/image_builder
 
 ### Скриншоты
 ![image](https://user-images.githubusercontent.com/64090632/229307194-e403aef2-1fce-43d5-9fed-536ca7816a3d.png)
+![image](https://user-images.githubusercontent.com/64090632/229307486-167bfa88-3453-4075-8330-ffdb529819db.png)
 
 
 
