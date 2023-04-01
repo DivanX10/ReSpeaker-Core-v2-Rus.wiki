@@ -150,10 +150,14 @@ cd /home/respeaker/image_builder
 ./publish/respeaker.io_stable.sh
 ```
 
-### Скриншоты
-![image](https://user-images.githubusercontent.com/64090632/229307194-e403aef2-1fce-43d5-9fed-536ca7816a3d.png)
-![image](https://user-images.githubusercontent.com/64090632/229307486-167bfa88-3453-4075-8330-ffdb529819db.png)
+Конец сборки выглядит так
 
+![image](https://user-images.githubusercontent.com/64090632/229307765-da6bc3eb-e9a2-4614-8374-40fca609a147.png)
+
+
+Готовый образ можно найти в папке `/home/respeaker/image_builder/deploy`
+
+![image](https://user-images.githubusercontent.com/64090632/229307835-cf1e0831-ad19-4602-a010-70868ad01d7d.png)
 
 
 
