@@ -136,10 +136,14 @@ rfs_ssh_banner="ReSpeaker Debian Stretch" #Отображаемая информ
 sudo apt-get install -y dosfstools git-core kpartx wget parted bmap-tools
 ```
 
+### Запуск сборки образа
+
 Переходим в папку сборщика образа image_builder
 ```
 cd /home/respeaker/image_builder
 ```
+
+> Внимание! Сборка занимает длительное время, может занимать до 120 минут, все зависит от количества пакетов
 
 Запускаем скрипт для сборки образа
 ```
@@ -153,3 +157,4 @@ cd /home/respeaker/image_builder
 
 ### Источники
 * [respeaker image_builder](https://github.com/respeaker/image_builder)
+* [beagleboard image-builder ](https://github.com/beagleboard/image-builder)
