@@ -8,10 +8,7 @@
 * [Как отформатировать установленный образ на внутреннем носителе eMMC](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Как-отформатировать-установленный-образ-на-внутреннем-носителе-eMMC)
 * [Как отформатировать SD карту](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Как-отформатировать-SD-карту)
 * [Oбновление Debian 9 Stretch до Debian 10 Buster](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Oбновление-Debian-9-Stretch-до-Debian-10-Buster)
-* [Автоматическое монтирование SD card](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Автоматическое-монтирование-SD-card)
 * [Как расширить корневой раздел, если Debian стоит на SD карте](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Как-расширить-корневой-раздел,-если-Debian-стоит-на-SD-карте)
-* [Как сменить пароль](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Как-сменить-пароль)
-* [Как настроить доступ по SFTP](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Как-настроить-доступ-по-SFTP)
 * [Как установить Python 3.9 на Debian 10](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Как-установить-Python-3.9-на-Debian-10)
 * [Утилита настройки ReSpeaker V2](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Утилита-настройки-ReSpeaker-V2)
 * [Пользовательский SSH баннер](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Пользовательский-SSH-баннер)
@@ -20,6 +17,20 @@
 
   
 </details>
+
+<details>
+  <summary>Заметки администратора</summary>
+  
+* [Как перезагружать respeaker командой reboot вместо systemctl reboot](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Как-перезагружать-respeaker-командой-reboot-вместо-systemctl-reboot)
+* [Как настроить доступ по SFTP](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Как-настроить-доступ-по-SFTP)
+* [Как сменить пароль](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Как-сменить-пароль)
+* [Автоматическое монтирование SD card](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Автоматическое-монтирование-SD-card)
+
+
+  
+</details>
+
+
 
 <details>
   <summary>Аудио</summary>
