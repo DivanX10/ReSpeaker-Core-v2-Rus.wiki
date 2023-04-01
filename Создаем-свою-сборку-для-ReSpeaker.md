@@ -133,7 +133,7 @@ rfs_ssh_banner="ReSpeaker Debian Stretch" #Отображаемая информ
 
 Устанавливаем пакеты 
 ```
-sudo apt-get install dosfstools git-core kpartx wget parted bmap-tools
+sudo apt-get install -y dosfstools git-core kpartx wget parted bmap-tools
 ```
 
 Переходим в папку сборщика образа image_builder
