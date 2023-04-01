@@ -13,7 +13,7 @@
 * [Утилита настройки ReSpeaker V2](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Утилита-настройки-ReSpeaker-V2)
 * [Пользовательский SSH баннер](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Пользовательский-SSH-баннер)
 * [Подключение к WiFi](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Подключение-к-WiFi)
-* [Делаем свой образ](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Создаем-свою-сборку-для-ReSpeaker)
+
 
   
 </details>
@@ -93,9 +93,20 @@
   
 </details>
 
+<details>
+  <summary>Образы</summary>
+  
+
+* [Делаем свой образ](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Создаем-свою-сборку-для-ReSpeaker)
+* []()
+* []()
+* []()
+  
+</details>
+
 
 <details>
-  <summary>Разное</summary>
+  <summary>3Д печать</summary>
   
 
 * [3D модель корпуса для ReSpeaker Core v2.0](https://www.thingiverse.com/thing:5925329)
