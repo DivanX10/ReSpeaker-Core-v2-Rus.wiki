@@ -13,7 +13,7 @@ git clone https://github.com/respeaker/image_builder.git
 ### Стартовый файл
 Скрипт `respeaker.io_stable.sh` запускает сборку образа. Это скрипт можно подправить так как нам нужно. Можно 
 
-Я отредактировал `respeaker.io_stable.sh` и привел к такому виду, где собирается один файл для SD. В строке `config_name="хххх"` вписываем имя конфигурационного файла. Я вписал config_name="respeaker-debian-stretch-iot-sd-custom", где `respeaker-debian-stretch-iot-sd-custom` это конфигурационный файл, в котором мы указываем устанавливаемые пакеты, логин, пароль, имя хоста
+Я отредактировал `respeaker.io_stable.sh` и привел к такому виду, где собирается один файл для SD. В строке `config_name="хххх"` вписываем имя конфигурационного файла. Я вписал config_name="respeaker-debian-stretch-iot-sd-custom", где `respeaker-debian-stretch-iot-sd-custom` это конфигурационный файл, в котором мы указываем устанавливаемые пакеты, логин, пароль, имя хоста. Если надо собрать образ для emmc, то тогда оставляем строки для сборки emmc и указываем нужный конфиг для сборки 
 
 ```
 #!/bin/bash -e
@@ -129,8 +129,22 @@ rfs_ssh_banner="ReSpeaker Debian Stretch" #Отображаемая информ
 
 
 
+Когда конфигурационный файл и скрипты отредактированы, можем приступить к сборке образа.
 
+Устанавливаем пакеты 
+```
+sudo apt-get install dosfstools git-core kpartx wget parted bmap-tools
+```
 
+Переходим в папку сборщика образа image_builder
+```
+cd /home/respeaker/image_builder
+```
+
+Запускаем скрипт для сборки образа
+```
+./publish/respeaker.io_stable.sh
+```
 
 
 
