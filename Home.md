@@ -98,7 +98,7 @@
   
 
 * [Делаем свой образ](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Создаем-свою-сборку-для-ReSpeaker)
-* []()
+* [Как редактировать собранный образ ххх.img](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Как-редактировать-собранный-образ-ххх.img)
 * []()
 * []()
   
