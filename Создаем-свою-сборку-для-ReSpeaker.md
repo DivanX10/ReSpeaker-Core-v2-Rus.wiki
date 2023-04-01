@@ -160,6 +160,16 @@ cd /home/respeaker/image_builder
 ![image](https://user-images.githubusercontent.com/64090632/229307835-cf1e0831-ad19-4602-a010-70868ad01d7d.png)
 
 
+Если после сборки не можете подключиться через консоль SSH, то подключитесь через Pytty выбрав serial port. не пугайтесь, если увидите черный фон, нажмите на Enter и появится окно с просьбой ввести пароль. Вся проблема в том, что не сгенерировали ключи и ключей попросту нет в папке /etc/ssh/ и поэтому мы не можем подключиться. Чтобы исправить это, необходимо сгенерировать ключи командой
+
+```
+/usr/bin/ssh-keygen -A
+```
+
+В папке /etc/ssh/ должны находиться ключи, которых после сборки почему-то нет
+
+![image](https://user-images.githubusercontent.com/64090632/229309673-59f08bb4-c4d9-4b3a-b4ba-f785063d9f23.png)
+
 
 ### Источники
 * [respeaker image_builder](https://github.com/respeaker/image_builder)
