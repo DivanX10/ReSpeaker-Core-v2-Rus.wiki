@@ -150,7 +150,8 @@ cd /home/respeaker/image_builder
 ./publish/respeaker.io_stable.sh
 ```
 
-
+### Скриншоты
+![image](https://user-images.githubusercontent.com/64090632/229307194-e403aef2-1fce-43d5-9fed-536ca7816a3d.png)
 
 
 
