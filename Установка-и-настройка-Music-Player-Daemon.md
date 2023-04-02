@@ -1,7 +1,7 @@
 ### Установка
 Установить пакет mpd
 ```
-sudo apt install -y mpd
+apt update && sudo apt upgrade -y && sudo apt install -y mpd
 ```
 
 ### Настройка
