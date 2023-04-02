@@ -19,7 +19,6 @@ nano ~/sshmybanner.sh
 cd
 sudo wget https://github.com/HydrexHD/SSH-Banner-Linux/archive/master.zip
 sudo unzip master.zip
-sudo mkdir - p /etc/update-motd.d /etc/update-motd.d-back /etc/init.d/Bootcount &&
 cd SSH-Banner-Linux-master
 sudo mv /etc/update-motd.d /etc/update-motd.d-back
 cd
