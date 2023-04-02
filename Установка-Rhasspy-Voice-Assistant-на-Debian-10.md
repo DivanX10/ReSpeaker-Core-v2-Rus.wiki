@@ -1,4 +1,4 @@
-> Важно! У ReSpeaker Core v2.0 образ с предустановленным debian 9.5. Rhasspy нельзя установить на Debian 9, можно установить на Debian 10, поэтому, если мы не хотим ставить Rhasspy в Docker, а хотим установить в Debian, то необходимо обновить с Debian 9 на Debian 10. Читаем инструкцию [Oбновление Debian 9 Stretch до Debian 10 Buster](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Oбновление-Debian-9-Stretch-до-Debian-10-Buster)
+> Важно! У ReSpeaker Core v2.0 образ с предустановленным debian 9. Rhasspy нельзя установить на Debian 9, можно установить на Debian 10, поэтому, если мы не хотим ставить Rhasspy в Docker, а хотим установить в Debian, то необходимо обновить с Debian 9 на Debian 10. Читаем инструкцию [Oбновление Debian 9 Stretch до Debian 10 Buster](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Oбновление-Debian-9-Stretch-до-Debian-10-Buster)
 
 Документация [Rhasspy Voice Assistant](https://rhasspy.readthedocs.io/en/latest/installation/#debian)
 
