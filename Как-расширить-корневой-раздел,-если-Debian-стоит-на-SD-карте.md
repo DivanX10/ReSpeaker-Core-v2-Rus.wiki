@@ -103,5 +103,10 @@ resize2fs /dev/mmcblk0p2
 ![image](https://user-images.githubusercontent.com/64090632/229352373-9770798a-7c1e-4e9f-94e6-76c0c2dd809c.png)
 
 
+После изменении настроек, перезагружаем систему
+```
+sudo systemctl reboot
+```
+
 </details>
 
