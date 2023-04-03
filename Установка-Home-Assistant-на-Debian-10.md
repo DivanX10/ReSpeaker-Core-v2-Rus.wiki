@@ -62,7 +62,7 @@ sudo useradd -rm homeassistant -G dialout,gpio,i2c
 
 Создаем папку `homeassistant` в папке srv
 ```
-sudo mkdir /srv/homeassistant
+sudo mkdir /home/homeassistant
 ```
 Установим пароль пользователю homeassistant
 ```
