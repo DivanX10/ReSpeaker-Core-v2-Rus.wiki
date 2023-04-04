@@ -113,13 +113,13 @@ pip3 install homeassistant==2023.1.7
 Установка всех пакетов что указано в файлике `requirements.txt`. Предварительно откройте файлик requirements.txt и сотрите первую строчку `-c homeassistant/package_constraints.txt`
 
 ```
-pip install -r requirements.txt
+pip3 install -r requirements.txt
 ``` 
 
 
 Установка всех пакетов что указано в файлике `requirements_all.txt`
 ```
-pip install -r requirements_all.txt
+pip3 install -r requirements_all.txt
 ``` 
 
 После успешной установки Home Assistant запустим в ручном режиме
