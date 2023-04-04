@@ -1,9 +1,11 @@
 ### Пояснение
 
-Можно установить Home Assistant в Docker и использовать Home Assistant любой версии без каких либо проблем. Home Assistant на Debian 10 нужен для того, чтобы отлавливать в MQTT от Rhasspy события и запускать светодиоды на ReSpeaker. Если это реализовать через Docker средствами ssh, то будет задержка
-в 5 секунд. Это связано с тем, что скрипт в Home Assistant проходит авторизацию (настроен беспарольный доступ), далее запускает python скрипт на Debian 10, а проект [HermesLedControl ](https://github.com/project-alice-assistant/HermesLedControl) не работает для ReSpeaker. Читаем [Issues](https://github.com/project-alice-assistant/HermesLedControl/issues/125), поэтому возникает вопрос как рулить светодиодами. Решение, ставим Home Assistant на Debian 10, убираем прослойку Docker и ssh.
+Для успешного запуска Home Assistant рекомендуется ставить на Debian 11. Последняя рекомендуемая версия Home Assistant 2023.1.7, которая может работать с python 3.9, а начиная с Home Assistant 2023.1.7 будет требовать python 3.10.
 
-Установить Home Assistant на Debian 10 по официальной документации оказалось не так просто, так как есть свои нюансы и я поделюсь как можно на ReSpeaker установить Home Assistant. На ReSpeaker нельзя установить Home Assistant последней версии из-за того, что на Debian 10 пакет rustc имеет версию 1.41 и не соответствует требованиям Home Assistant, а для установки Home Assistant требуется `rustc 1.48`, отсюда и возникает проблема с установкой Home Assistant последней версии. Поэтому мы можем использовать ту версию Home Assistant, где требуется пакет не выше `rustc 1.41`
+Можно установить Home Assistant в Docker и использовать Home Assistant любой версии без каких либо проблем. Home Assistant на Debian 11 нужен для того, чтобы отлавливать в MQTT от Rhasspy события и запускать светодиоды на ReSpeaker. Если это реализовать через Docker средствами ssh, то будет задержка
+в 5 секунд. Это связано с тем, что скрипт в Home Assistant проходит авторизацию (настроен беспарольный доступ), далее запускает python скрипт на Debian 10, а проект [HermesLedControl ](https://github.com/project-alice-assistant/HermesLedControl) не работает для ReSpeaker. Читаем [Issues](https://github.com/project-alice-assistant/HermesLedControl/issues/125), поэтому возникает вопрос как рулить светодиодами. Решение, ставим Home Assistant на Debian 11, убираем прослойку Docker и ssh.
+
+Установить Home Assistant на Debian 10 по официальной документации оказалось не так просто, так как есть свои нюансы и я поделюсь как можно на ReSpeaker установить Home Assistant. На ReSpeaker нельзя установить Home Assistant последней версии из-за того, что на Debian 10 пакет rustc имеет версию 1.41 и не соответствует требованиям Home Assistant, а для установки Home Assistant требуется `rustc 1.48`, отсюда и возникает проблема с установкой Home Assistant последней версии. Поэтому Home Assistant будем ставить на Debian 11
 
 
 Когда ставил Home Assistant последней версии на Debian 10, то получал вот такую ошибку
@@ -41,9 +43,9 @@ rustc: 1.41.1
           =============================DEBUG ASSISTANCE=============================
 ```
 
-### Установка Home Assistant
+### Установка Home Assistant на Debian 11
 
-Устанавливаем Home Assistant в виртуальную среду python по этой [инструкции](https://www.home-assistant.io/installation/raspberrypi/#create-the-virtual-environment), но с некоторыми нюансами. Можете просто почитать доку для понимания, но мы будет ставить иначе.
+Устанавливаем Home Assistant в виртуальную среду python
 
 Обновим систему
 ```
