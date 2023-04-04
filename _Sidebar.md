@@ -4,17 +4,30 @@
 * [Какой образ выбрать и что они означают](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Какой-образ-выбрать-и-что-они-означают)
 * [Как отформатировать установленный образ на внутреннем носителе eMMC](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Как-отформатировать-установленный-образ-на-внутреннем-носителе-eMMC)
 * [Как отформатировать SD карту](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Как-отформатировать-SD-карту)
-* [Oбновление Debian 9 Stretch до Debian 10 Buster](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Oбновление-Debian-9-Stretch-до-Debian-10-Buster)
-* [Автоматическое монтирование SD card](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Автоматическое-монтирование-SD-card)
-* [Как расширить корневой раздел, если Debian стоит на SD карте](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Как-расширить-корневой-раздел,-если-Debian-стоит-на-SD-карте)
-* [Как сменить пароль](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Как-сменить-пароль)
-* [Как настроить доступ по SFTP](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Как-настроить-доступ-по-SFTP)
+* [Как обновить до Debian 10 Buster](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Как-обновить-до-Debian-10-Buster)
+* [Как обновить до Debian 11 Bullseye](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Как-обновить-до-Debian-11-Bullseye)
+* [Как установить Python 3.9 на Debian 10](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Как-установить-Python-3.9-на-Debian-10)
 * [Утилита настройки ReSpeaker V2](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Утилита-настройки-ReSpeaker-V2)
 * [Пользовательский SSH баннер](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Пользовательский-SSH-баннер)
 * [Подключение к WiFi](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Подключение-к-WiFi)
 
+
   
 </details>
+
+<details>
+  <summary>Заметки администратора</summary>
+  
+* [Как перезагружать respeaker командой reboot вместо systemctl reboot](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Как-перезагружать-respeaker-командой-reboot-вместо-systemctl-reboot)
+* [Как настроить доступ по SFTP](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Как-настроить-доступ-по-SFTP)
+* [Как сменить пароль](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Как-сменить-пароль)
+* [Как расширить корневой раздел, если Debian стоит на SD карте](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Как-расширить-корневой-раздел,-если-Debian-стоит-на-SD-карте)
+* [Автоматическое монтирование SD card](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Автоматическое-монтирование-SD-card)
+* [Как создать домашнюю папку пользователя](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Как-создать-домашнюю-папку-пользователя)
+  
+</details>
+
+
 
 <details>
   <summary>Аудио</summary>
@@ -22,6 +35,8 @@
 * [Установка и настройка PulseAudio для seeed voicecard](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Установка-и-настройка-PulseAudio-для-seeed-voicecard)
 * [Проверка и воспроизведение записи речи](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Проверка-и-воспроизведение-записи-речи)
 * [Установка и настройка Music Player Daemon](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Установка-и-настройка-Music-Player-Daemon)
+* [Debian 10 и 11. Нет звука](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Debian-10-и-11.-Нет-звука)
+
   
 </details>
 
@@ -45,16 +60,23 @@
 </details>
 
 
-
-
-
-
 <details>
   <summary>Локальные голосовые системы</summary>
   
 * [Какие голосовые ассистенты можно использовать](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Какие-голосовые-ассистенты-можно-использовать)
 * [Установка Rhasspy Voice Assistant на Debian 10](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Установка-Rhasspy-Voice-Assistant-на-Debian-10)
+* [Установка Rhasspy Voice Assistant на Debian 11](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Установка-Rhasspy-Voice-Assistant-на-Debian-11)
 * [Запускаем Rhasspy в Docker](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Запускаем-Rhasspy-в-Docker)
+* [Silero TTS Service (хороший синтез речи)](https://github.com/Navatusein/Silero-TTS-Service)
+  
+</details>
+
+
+<details>
+  <summary>Облачные голосовые системы</summary>
+  
+
+[Google Assistant](https://medium.com/google-cloud/how-to-build-your-own-smart-speaker-google-assistant-google-cloud-actions-on-google-and-eec1169d9435)
   
 </details>
 
@@ -62,20 +84,33 @@
 <details>
   <summary>Home Assistant</summary>
   
-
+* [Установка Home Assistant на Debian 11](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Установка-Home-Assistant-на-Debian-11)
 * [Запускаем Home Assistant в Docker](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Запускаем-Home-Assistant-в-Docker)
 * [Установка HASS Configurator в Home Assistant](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Установка-HASS-Configurator-в-Home-Assistant)
   
 </details>
 
+<details>
+  <summary>Образы</summary>
+  
 
+* [Делаем свой образ](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Создаем-свою-сборку-для-ReSpeaker)
+* [Как редактировать собранный образ ххх.img](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Как-редактировать-собранный-образ-ххх.img)
+* []()
+* []()
+  
+</details>
 
 
 <details>
-  <summary>Разное</summary>
+  <summary>3Д печать</summary>
   
 
 * [3D модель корпуса для ReSpeaker Core v2.0](https://www.thingiverse.com/thing:5925329)
   
 </details>
+
+
+
+
 
