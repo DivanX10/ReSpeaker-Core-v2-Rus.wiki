@@ -2,7 +2,7 @@
 
 Предварительно обновим пакеты
 ```
-apt update && sudo apt upgrade -y && 
+apt update && sudo apt upgrade -y
 ```
 
 Установить пакет mpd
