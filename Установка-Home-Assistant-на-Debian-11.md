@@ -109,3 +109,43 @@ pip3 install homeassistant==2023.1.7
 ```
 hass
 ```
+
+Опциональный запуск hass с аргументами
+
+```
+$ hass -h
+usage: hass [-h] [--version] [-c path_to_config_dir] [--safe-mode]
+            [--debug] [--open-ui] [--skip-pip] [-v] [--log-rotate-days LOG_ROTATE_DAYS]
+            [--log-file LOG_FILE] [--log-no-color] [--script ...] [--ignore-os-check]
+
+
+optional arguments:
+  -h, --help            Показать справочное сообщение и завершить работу
+  --version             Показать версию Home Assistant и завершить работу
+  -c path_to_config_dir, --config path_to_config_dir
+                        Каталог, содержащий конфигурацию Home Assistant
+  --safe-mode           Запуск Home Assistant в безопасном режиме
+  --debug               Запуск Home Assistant в отладочном режиме
+  --open-ui             Открыть веб-интерфейс в браузере
+  --skip-pip            Пропустить установку необходимых пакетов при запуске
+  -v, --verbose         Включить подробное ведение журнала в файл
+  --log-rotate-days LOG_ROTATE_DAYS
+                        Включает ежедневную ротацию журнала и сохраняет его в соответствии с указанными днями
+  --log-file LOG_FILE   Файл журнала для записи. Если не задано, используется CONFIG/home-assistant.log
+  --log-no-color        Отключить цветное журналирование
+  --script ...          Запустите один из встроенных скриптов
+  --ignore-os-check     Пропустить проверку операционной системы
+
+```
+
+Пример запуска с опцией
+
+Запуск c конфигурацией в configuration.yaml
+```
+hass -с
+``` 
+
+Запуск c пропуском установки необходимых пакетов при запуске
+```
+hass --skip-pip
+``` 
