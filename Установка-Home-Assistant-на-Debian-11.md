@@ -110,6 +110,18 @@ pip3 install homeassistant==2023.1.7
 
 > Если во время запуска возникли проблемы с установкой, то вероятно не установились пакеты, нужно смотреть требования пакетов в архиве Home Assistant. Скачаем [архив Home Assistant](https://github.com/home-assistant/core/tags) с нужной версией, открываем архив, находим файл `requirements.txt ` где указаны необходимые пакеты для работы
 
+Установка всех пакетов что указано в файлике `requirements.txt`. Предварительно откройте файлик requirements.txt и сотрите первую строчку `-c homeassistant/package_constraints.txt`
+
+```
+pip install -r requirements.txt
+``` 
+
+
+Установка всех пакетов что указано в файлике `requirements_all.txt`
+```
+pip install -r requirements_all.txt
+``` 
+
 После успешной установки Home Assistant запустим в ручном режиме
 ```
 hass
