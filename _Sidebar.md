@@ -96,7 +96,7 @@
 
 * [Делаем свой образ](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Создаем-свою-сборку-для-ReSpeaker)
 * [Как редактировать собранный образ ххх.img](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Как-редактировать-собранный-образ-ххх.img)
-* []()
+* [Скачать свежие образы](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Образы)
 * []()
   
 </details>
@@ -109,8 +109,3 @@
 * [3D модель корпуса для ReSpeaker Core v2.0](https://www.thingiverse.com/thing:5925329)
   
 </details>
-
-
-
-
-
