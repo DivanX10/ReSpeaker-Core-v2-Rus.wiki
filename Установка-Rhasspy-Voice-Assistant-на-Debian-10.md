@@ -93,6 +93,11 @@ RestartSec=30
 WantedBy=multi-user.target
 ```
 
+Если не сделали пробный запуск, то папка rhasspy с профилем не будет создана, поэтому можем ее создать вручную
+```
+mkdir -p /home/respeaker/.config/rhasspy
+```
+
 Назначаем владельца папке, укажем пользователя и группу respeaker
 ```
 chown respeaker:respeaker /home/respeaker/.config/rhasspy
