@@ -87,7 +87,7 @@
 <details>
   <summary>Home Assistant</summary>
   
-
+* [Установка Home Assistant на Debian 11](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Установка-Home-Assistant-на-Debian-11)
 * [Запускаем Home Assistant в Docker](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Запускаем-Home-Assistant-в-Docker)
 * [Установка HASS Configurator в Home Assistant](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Установка-HASS-Configurator-в-Home-Assistant)
   
