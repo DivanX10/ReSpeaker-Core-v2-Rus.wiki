@@ -152,6 +152,7 @@ cd /home/respeaker/image_builder
 
 Конец сборки выглядит так
 
+![image](https://user-images.githubusercontent.com/64090632/229837589-86592730-1766-4aaa-bea4-9f2e4e45c04e.png)
 ![image](https://user-images.githubusercontent.com/64090632/229307765-da6bc3eb-e9a2-4614-8374-40fca609a147.png)
 
 
