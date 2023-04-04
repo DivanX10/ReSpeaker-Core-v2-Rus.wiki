@@ -71,7 +71,7 @@ passwd homeassistant
 
 Назначаем папке пользователя `homeassistant`
 ```
-sudo chown homeassistant:homeassistant /srv/homeassistant
+sudo chown homeassistant:homeassistant /home/homeassistant
 ```
 
 Создаем виртуальное окружение для Home Assistant Core, для этого переключимся на пользователя homeassistant, а после устанавливаем Home Assistant
@@ -79,7 +79,7 @@ sudo chown homeassistant:homeassistant /srv/homeassistant
 
 ```
 sudo -u homeassistant -H -s
-cd /srv/homeassistant
+cd /home/homeassistant
 python3.9 -m venv .
 source bin/activate
 python3 -m pip install wheel
