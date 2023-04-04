@@ -49,13 +49,15 @@ pip install setuptools-scm
 pip install -U -e .
 ```
 
+> Важно! Скрпиты запускать от пользователя root или через sudo и обязательно пользователь должен быть в группе `spi`
+
 Проверяем работу ReSpeaker Core v2.0
 ```
-python examples/respeaker_v2_pixel_ring.py
+sudo python examples/respeaker_v2_pixel_ring.py
 ```
 или
 ```
-python ~/pixel_ring/examples/respeaker_v2_pixel_ring.py
+sudo python ~/pixel_ring/examples/respeaker_v2_pixel_ring.py
 ```
 
 Возможно понадобиться установить
