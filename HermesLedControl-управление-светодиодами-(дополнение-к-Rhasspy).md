@@ -23,9 +23,27 @@ sudo chmod +x hlc_download.sh
 sudo ./hlc_download.sh
 ```
 
+### Проверка работы
+Прежде чем задать настройки, можно провести отладку. Запустить предварительно со своими параметрами и посмотреть в консоли вывод сообщении и можно увидеть, работают ли светодиоды
 
+После успешной установки HermesLedControl остановим службу HermesLedControl
+
+```
+sudo systemctl stop hermesledcontrol
+```
+
+Проверить статус службы
+```
+sudo systemctl status hermesledcontrol
+```
+
+Переходим в папку HermesLedControl, указываем путь к папке
+```
+cd /root/HermesLedControl
+```
 
 
 
 ### Источники
-[HermesLedControl](https://github.com/project-alice-assistant/HermesLedControl)
+* [HermesLedControl](https://github.com/project-alice-assistant/HermesLedControl)
+* [HermesLedControl Arguments customization](https://github.com/project-alice-assistant/HermesLedControl/wiki/Arguments-customization)
