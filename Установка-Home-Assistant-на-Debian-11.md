@@ -52,9 +52,14 @@ rustc: 1.41.1
 sudo apt update && apt upgrade -y
 ```
 
-Перед установкой Home Assistant необходимо установить python 3.9. Читаем Установка python 3.9. Поставим необходимые библиотеки
+Перед установкой Home Assistant необходимо установить пакеты
 ```
 sudo apt-get install -y python3 python3-dev python3-venv python3-pip bluez libffi-dev libssl-dev libjpeg-dev zlib1g-dev autoconf build-essential libopenjp2-7 libtiff5 libturbojpeg0-dev tzdata
+```
+
+Обязательно ставим пакет `rust-1.48`
+```
+sudo apt install libstd-rust-1.48
 ```
 
 Cоздаем локального пользователя homeassistant для работы Home Assistant Core.
