@@ -23,6 +23,46 @@ sudo chmod +x hlc_download.sh
 sudo ./hlc_download.sh
 ```
 
+Во время установки выберем rhasspy, указав цифру 2
+ 
+![image](https://user-images.githubusercontent.com/64090632/229897850-7cc4514e-cadf-405f-b5fc-dc975d262925.png)
+
+
+Укажем путь к профилю rhasspy `/home/respeaker/.config/rhasspy/profiles/ru/profile.json`
+
+![image](https://user-images.githubusercontent.com/64090632/229898143-51347bc6-d969-4170-baa7-ab78f25bae2a.png)
+
+Выберем respeakerCoreV2, указав цифру 9
+
+![image](https://user-images.githubusercontent.com/64090632/229898259-88125129-e6bf-4cbd-b0c2-b7cd5b53a89d.png)
+
+Выбираем любую анимацию для работы светодиодов. Я выбрал google, указав цифру 2
+
+![image](https://user-images.githubusercontent.com/64090632/229898569-497a6437-96ed-4533-b361-c7745391cb7f.png)
+
+Оставляем как есть
+
+![image](https://user-images.githubusercontent.com/64090632/229898669-95dcf40a-0d1e-4661-8b1d-e0c6a722b378.png)
+
+Отказываемся от установки DoA, указав `no`
+
+![image](https://user-images.githubusercontent.com/64090632/229898790-5b4946c6-c487-4491-b316-83ac5d708de7.png)
+
+Далее пойдет процесс установки. Ждем окончания установки и в конце не соглашаемся на применение настроек для respeakerCoreV2. Нам это не нужно, так как сотрет настройки звука
+
+![image](https://user-images.githubusercontent.com/64090632/229899155-99f4cf3a-79ba-483a-b794-6a465c1fd06e.png)
+
+
+Отказываемся на применение настроек для respeakerCoreV2
+
+![image](https://user-images.githubusercontent.com/64090632/229899531-08869eab-e09a-42a1-8e4c-bdf7cbe56b27.png)
+
+
+Установка завершена
+
+![image](https://user-images.githubusercontent.com/64090632/229899665-0cd9565d-df48-4b53-a5ff-8a4dd1a3ccc9.png)
+
+
 ### Проверка работы
 Прежде чем задать настройки, можно провести отладку. Запустить предварительно со своими параметрами и посмотреть в консоли вывод сообщении и можно увидеть, работают ли светодиоды
 
