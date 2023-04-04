@@ -8,6 +8,7 @@
 * [Как отформатировать установленный образ на внутреннем носителе eMMC](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Как-отформатировать-установленный-образ-на-внутреннем-носителе-eMMC)
 * [Как отформатировать SD карту](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Как-отформатировать-SD-карту)
 * [Oбновление Debian 9 Stretch до Debian 10 Buster](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Oбновление-Debian-9-Stretch-до-Debian-10-Buster)
+* [Oбновление до Debian 11 Bullseye](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Oбновление-до-Debian-11-Bullseye)
 * [Как установить Python 3.9 на Debian 10](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Как-установить-Python-3.9-на-Debian-10)
 * [Утилита настройки ReSpeaker V2](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Утилита-настройки-ReSpeaker-V2)
 * [Пользовательский SSH баннер](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Пользовательский-SSH-баннер)
