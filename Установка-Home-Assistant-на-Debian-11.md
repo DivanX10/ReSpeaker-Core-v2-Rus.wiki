@@ -62,13 +62,19 @@ Cоздаем локального пользователя homeassistant для
 sudo useradd -rm homeassistant -G dialout,gpio,i2c
 ```
 
-Создаем папку `homeassistant` в папке srv
-```
-sudo mkdir /srv/homeassistant
-```
 Установим пароль пользователю homeassistant
 ```
 passwd homeassistant
+```
+
+Переключаемся на пользователя homeassistant
+```
+sudo -u homeassistant -H -s
+```
+
+Создаем папку `homeassistant` в папке srv
+```
+sudo mkdir /srv/homeassistant
 ```
 
 Назначаем папке пользователя `homeassistant`
@@ -76,14 +82,19 @@ passwd homeassistant
 sudo chown homeassistant:homeassistant /srv/homeassistant
 ```
 
-Создаем виртуальное окружение для Home Assistant Core, для этого переключимся на пользователя homeassistant, а после устанавливаем Home Assistant
-> Обратите внимание, что я использую `python3.9 -m venv .`. это связано с тем, что в Debian 10 по умолчанию установлен python 3.7 и если мы запустим python3 -m venv ., то мы запустим виртуальное окружение с той версией python, которая установлена в Debian 10, а это python 3.7 и мы не сможем запустить Home Assistant, так как будем получать предупреждение о том, что необходимо использовать python не ниже python 3.8. Ставить python 3.10 не стоит, так как у нас последняя версия Home Assistant не запустится из-за отсутствующего пакета `rustc: 1.48` в Debian 10
-
+Перейдем в созданную папку homeassistant
 ```
-sudo -u homeassistant -H -s
 cd /srv/homeassistant
+```
+
+Создадим виртуальное окружение
+```
 python3 -m venv .
 source bin/activate
+```
+
+Установим пакет wheel
+```
 python3 -m pip install wheel
 ```
 
