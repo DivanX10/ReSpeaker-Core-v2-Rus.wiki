@@ -62,7 +62,7 @@ sudo useradd -rm homeassistant -G dialout,gpio,i2c
 
 Создаем папку `homeassistant` в папке srv
 ```
-sudo mkdir /home/homeassistant
+sudo mkdir /srv/homeassistant
 ```
 Установим пароль пользователю homeassistant
 ```
@@ -71,7 +71,7 @@ passwd homeassistant
 
 Назначаем папке пользователя `homeassistant`
 ```
-sudo chown homeassistant:homeassistant /home/homeassistant
+sudo chown homeassistant:homeassistant /srv/homeassistant
 ```
 
 Создаем виртуальное окружение для Home Assistant Core, для этого переключимся на пользователя homeassistant, а после устанавливаем Home Assistant
@@ -79,8 +79,8 @@ sudo chown homeassistant:homeassistant /home/homeassistant
 
 ```
 sudo -u homeassistant -H -s
-cd /home/homeassistant
-python3.9 -m venv .
+cd /srv/homeassistant
+python3 -m venv .
 source bin/activate
 python3 -m pip install wheel
 ```
