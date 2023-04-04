@@ -59,6 +59,7 @@
   
 * [Установка Pixel Ring (RGB светодиодное кольцо на плате)](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Установка-Pixel-Ring-(RGB-светодиодное-кольцо-на-плате))
 * [Как использовать кнопку на плате](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Как-использовать-кнопку-на-плате)
+* [Как включить светодиоды](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Как-включить-светодиоды)
   
 </details>
 
