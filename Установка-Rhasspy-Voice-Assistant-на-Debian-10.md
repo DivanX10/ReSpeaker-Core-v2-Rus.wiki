@@ -23,6 +23,7 @@ sudo nano /etc/mosquitto/conf.d/mosquitto.conf
 Добавляем
 ```
 listener 1883
+listener 12183
 allow_anonymous true
 ```
 
