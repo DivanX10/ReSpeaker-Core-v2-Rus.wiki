@@ -103,6 +103,52 @@ sudo /home/respeaker/leds_ring/python turn_on_leds.py
 ![image](https://user-images.githubusercontent.com/64090632/230187933-d82c0ea2-653c-4b2e-939b-45a70c2b1620.png)
 
 
+Запуск скрипта turn_on_leds.py включает светодиоды и они будут работать до перезагрузки ОС, но стоит перезагрузить ОС, HermesLedControl не сможет управлять светодиодами, поэтому мы создадим автозагрузку python скрипта `turn_on_leds.py`
+
+Создаем службу `ledsring.service`
+
+```
+nano /etc/systemd/system/ledsring.service
+```
+
+Добавляем в созданный файлик `ledsring.service`
+
+```
+[Unit]
+Description=Leds Ring
+After=multi-user.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python2 /home/respeaker/leds_ring/turn_on_leds.py
+Restart=always
+
+[Install]
+WantedBy=multi-user.target
+
+```
+
+Перезапускаем демон
+```
+sudo systemctl daemon-reload
+```
+
+Активируем автозагрузку службы ledsring.service
+```
+sudo systemctl enable ledsring.service
+```
+
+Запустим службу ledsring.service
+```
+sudo systemctl start ledsring.service
+```
+
+Для теста перезагружаем систему и если все сделано верно, то при обращении к Rhasspy светодиоды начнут мигать
+```
+reboot
+```
+
+
 ***
 ### Конфигурационный файл HermesLedControl
 
