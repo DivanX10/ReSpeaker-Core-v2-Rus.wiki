@@ -180,6 +180,27 @@ sudo systemctl restart hermesledcontrol
 
 
 ***
+### Отладочный режим
+
+Если нужно что-то проверить, посмотреть вывод логов в консоль, попробовать различные паттерны или другие параметры, то можно перевести HermesLedControl в режим отладки.
+
+Останавливаем службу HermesLedControl
+```
+sudo systemctl stop hermesledcontrol
+```
+
+Переходим в папку HermesLedControl
+```
+cd /home/respeaker/HermesLedControl
+```
+
+и запустим с аргументами. На примере я запустил HermesLedControl со своими аргументами. Подробнее с аргументами можно ознакомиться [здесь](https://github.com/project-alice-assistant/HermesLedControl/wiki/Arguments-customization)
+
+```
+./venv/bin/python main.py --debug=True --engine=rhasspy --hardware=respeakerCoreV2 --mqttServer=localhost --mqttPort=1883 --clientId=respeakerv2 --leds=12 --pattern=google --pathToConfig=/home/respeaker/.config/rhasspy/profiles/ru/profile.json
+```
+
+***
 
 ### Справочная информация
 
