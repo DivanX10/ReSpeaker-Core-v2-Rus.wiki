@@ -25,8 +25,7 @@ sudo dpkg --build tmp rhasspy_armhf.deb
 
 Установим пакеты 
 ```
-pip install jq sox python-espeak PyAudio
-sudo apt install -y libatlas3-base libopenblas-base supervisor mosquitto portaudio19-dev
+sudo apt install -y python3-espeak jq sox python3-pyaudio libatlas3-base libopenblas-base portaudio19-dev
 ```
 
 Если возникают ошибки при установки пакетов
