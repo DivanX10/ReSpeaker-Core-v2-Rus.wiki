@@ -1,12 +1,29 @@
 ### Введение
-HermesLedControl позволяет управлять светодиодами на ReSpeaker и работает как дополнение к Rhasspy. Обращаясь к колонке, светодиоды будут мигать так, как нам хочется. Можно использовать готовые наборы анимации или создать свои.
+[HermesLedControl](https://github.com/project-alice-assistant/HermesLedControl) позволяет управлять светодиодами на ReSpeaker Core v2 и работает как дополнение к Rhasspy. Обращаясь к колонке, светодиоды будут мигать. Можно использовать готовые наборы анимации: 'google', 'alexa', 'projectalice', 'kiboost' или создать свои.
 
-> Важно! Светодиоды на ReSpeaker Core v2 через HermesLedControl работают, но имеют некоторую странность. Светодиоды могут включаться, а могут и не включаться, а запуская свой скрипт для включения светодиодов, анимация светодиодов отрабатывает и в чем такая причина пока не ясно. Подробнее читайте [HermesLedControl. Что делать если светодиоды не включаются](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/HermesLedControl.-Что-делать-если-светодиоды-не-включаются)
+
+> Важно! [Скрипты Pixel Ring](https://github.com/respeaker/pixel_ring/tree/master/examples) работают на ReSpeaker Core v2, но в них пропсиан код на включение и выключение светодиодов и когда скрипт отрабатывает, то HermesLedControl не может включить светодиоды и не будут светодиоды ари активации различных функции. 
+
+Если вы все таки запускали скрипты Pixel Ring, то скачайте мой набор скриптов и запустите файлик `turn_on_leds.py`
+
+Скачать архивный файл leds_ring.zip
+```
+wget https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/raw/main/files/leds_ring.zip
+```
+
+Распаковать архивный файл leds_ring.zip
+```
+unzip leds_ring.zip
+```
+
+Запустить `turn_on_leds.py` можно командой. Указываем путь к файлу
+```
+sudo /home/respeaker/leds_ring/python2 turn_on_leds.py
+```
 
 > Обязательно читаем [Как включить светодиоды](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Как-включить-светодиоды), без этого у нас не будут работать светодиоды, так как для их работы требуются повышенные права и пользователь должен быть в группе `spi`
 
-### Установка
-> Рекомендуется HermesLedControl устанавливать под пользователем root, чтобы у HermesLedControl был доступ к `spidev0.0` и `spidev0.1` для включения светодиодов
+### Установка HermesLedControl
 
 Скачаем установщик, который сам все делает. Наша задача правильно отвечать на вопросы
 ```
@@ -44,7 +61,7 @@ sudo ./hlc_download.sh
 
 ![image](https://user-images.githubusercontent.com/64090632/229898669-95dcf40a-0d1e-4661-8b1d-e0c6a722b378.png)
 
-Отказываемся от установки DoA, указав `no`
+Отказываемся от установки DoA, указав `no` или цифру '2'
 
 ![image](https://user-images.githubusercontent.com/64090632/229898790-5b4946c6-c487-4491-b316-83ac5d708de7.png)
 
@@ -53,7 +70,7 @@ sudo ./hlc_download.sh
 ![image](https://user-images.githubusercontent.com/64090632/229899155-99f4cf3a-79ba-483a-b794-6a465c1fd06e.png)
 
 
-Отказываемся на применение настроек для respeakerCoreV2
+Отказываемся на применение настроек для ReSpeaker Core v2, нам это не нужно, так как устанавливаемые пакеты все равно не будут работать с ReSpeaker Core v2. Наш рабочий вариант, это Pixel Ring/ 
 
 ![image](https://user-images.githubusercontent.com/64090632/229899531-08869eab-e09a-42a1-8e4c-bdf7cbe56b27.png)
 
@@ -61,6 +78,8 @@ sudo ./hlc_download.sh
 Установка завершена
 
 ![image](https://user-images.githubusercontent.com/64090632/229899665-0cd9565d-df48-4b53-a5ff-8a4dd1a3ccc9.png)
+
+
 
 
 ### Проверка работы
