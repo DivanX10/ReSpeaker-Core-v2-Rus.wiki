@@ -79,12 +79,58 @@ sudo ./hlc_download.sh
 ![image](https://user-images.githubusercontent.com/64090632/230177143-4d54108e-47c0-453b-9734-e3c7ee388af7.png)
 
 
-При первом запуске светодиоды у нас работать не будут. Чтобы светодиоды заработали, их нужно включить через скрипт
-
-
 Проверим статус службы HermesLedControl, чтобы убедиться в том, что служба HermesLedControl запущена 
 ```
 sudo systemctl status hermesledcontrol
+```
+
+> Важно! При первом запуске HermesLedControl светодиоды на ReSpeaker Core v2 у нас работать не будут. Чтобы светодиоды заработали, их нужно включить через скрипт `turn_on_leds.py`. Читаем "[Как включить светодиоды](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Как-включить-светодиоды)"
+
+Если файл `turn_on_leds.py` находится в /home/respeaker/leds_ring/, то запускаем так
+```
+sudo /home/respeaker/leds_ring/python turn_on_leds.py
+```
+
+С первого раза может не запуститься, так что можно даже запустить один скрипт, а после второй, например
+
+```
+sudo /home/respeaker/leds_ring/python led_wakeup.py
+sudo /home/respeaker/leds_ring/python turn_on_leds.py
+```
+
+После этого в Rhasspy нажимаем на кнопку Wake Up и нас должны заработать светодиоды через HermesLedControl
+
+![image](https://user-images.githubusercontent.com/64090632/230187933-d82c0ea2-653c-4b2e-939b-45a70c2b1620.png)
+
+
+***
+### Конфигурационный файл HermesLedControl
+
+Конфигурационный файл HermesLedControl править аккуратно, не добавлять ничего лишнего, только можно изменить текущие строки,  например указать паттерны для работы цветового эффекта, а их 4 вида:
+
+* pattern: "google"
+* pattern: "alexa"
+* pattern: "projectalice"
+* pattern: "kiboost"
+
+Так выглядит правильная настройка в `configuration.yml`
+```
+engine: "rhasspy"
+pathToConfig: "/home/respeaker/.config/rhasspy/profiles/ru/profile.json"
+hardware: "respeakerCoreV2"
+pattern: "google"
+enableDoA: false
+```
+
+Открыть `configuration.yml` можно командой
+
+```
+nano /home/respeaker/.config/HermesLedControl/configuration.yml
+```
+
+После правки паттерна или что-то еще в configuration.yml, обязательно перезапускаем службу HermesLedControl
+```
+sudo systemctl restart hermesledcontrol
 ```
 
 
