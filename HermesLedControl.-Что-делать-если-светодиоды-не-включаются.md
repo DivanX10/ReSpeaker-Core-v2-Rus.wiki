@@ -17,10 +17,11 @@ nano /home/respeaker/HermesLedControl/models/HermesLedControl.py
 Находим строчку `self._logger.debug("On listen received but it wasn't for me")` и следующей строкой добавляем код, где мы указываем путь к python скрипту который будем запускать 
 
 ```
-subprocess.call("sudo python2 /home/respeaker/leds/voice_led_01.py", shell=True)
+subprocess.call("sudo python2 /home/respeaker/leds/led_wakeup.py", shell=True)
 ```
 
-![image](https://user-images.githubusercontent.com/64090632/229910455-dbe8f2f9-78ca-4357-8ead-aba0722a9b6f.png)
+![image](https://user-images.githubusercontent.com/64090632/229959166-e08718ce-f8dc-490e-9da8-4618730267c2.png)
+
 
 Сохраняем изменение и запускаем службу HermesLedControl
 ```
