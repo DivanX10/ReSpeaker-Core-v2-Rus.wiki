@@ -74,38 +74,59 @@ sudo ./hlc_download.sh
 ![image](https://user-images.githubusercontent.com/64090632/230176981-5c8bcfed-cd8e-4085-8435-3c56da26e600.png)
 
 
-
-Отказываемся на применение настроек для ReSpeaker Core v2, нам это не нужно, так как устанавливаемые пакеты все равно не будут работать с ReSpeaker Core v2. Наш рабочий вариант, это Pixel Ring/ 
-
-![image](https://user-images.githubusercontent.com/64090632/229899531-08869eab-e09a-42a1-8e4c-bdf7cbe56b27.png)
-
-
 Установка завершена
 
 ![image](https://user-images.githubusercontent.com/64090632/230177143-4d54108e-47c0-453b-9734-e3c7ee388af7.png)
 
 
+При первом запуске светодиоды у нас работать не будут. Чтобы светодиоды заработали, их нужно включить через скрипт
 
 
-
-### Проверка работы
-Прежде чем задать настройки, можно провести отладку. Запустить предварительно со своими параметрами и посмотреть в консоли вывод сообщении и можно увидеть, работают ли светодиоды
-
-После успешной установки HermesLedControl остановим службу HermesLedControl
-
-```
-sudo systemctl stop hermesledcontrol
-```
-
-Проверить статус службы
+Проверим статус службы HermesLedControl, чтобы убедиться в том, что служба HermesLedControl запущена 
 ```
 sudo systemctl status hermesledcontrol
 ```
 
-Переходим в папку HermesLedControl, указываем путь к папке
+
+***
+
+### Справочная информация
+
+Запустить службу HermesLedControl
 ```
-cd /root/HermesLedControl
+sudo systemctl start hermesledcontrol
 ```
+
+Остановить службу HermesLedControl
+```
+sudo systemctl stop hermesledcontrol
+```
+
+Перезапустить службу HermesLedControl
+```
+sudo systemctl restart hermesledcontrol
+```
+
+Проверить статус службу HermesLedControl
+```
+sudo systemctl status hermesledcontrol
+```
+
+Активировать автозапуск службы HermesLedControl
+```
+sudo systemctl enable hermesledcontrol.service
+```
+Остановить автозапуск службы HermesLedControl
+```
+sudo systemctl disable hermesledcontrol.service
+```
+
+Открыть и отредактировать файл hermesledcontrol.service
+```
+sudo nano /etc/systemd/system/hermesledcontrol.service
+```
+
+
 
 
 
