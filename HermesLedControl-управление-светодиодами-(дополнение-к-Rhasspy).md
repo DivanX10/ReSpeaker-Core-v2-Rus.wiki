@@ -128,7 +128,7 @@ enableDoA: false
 nano /home/respeaker/.config/HermesLedControl/configuration.yml
 ```
 
-После правки паттерна или что-то еще в configuration.yml, обязательно перезапускаем службу HermesLedControl
+После правки паттерна или что-то еще в `configuration.yml`, обязательно перезапускаем службу HermesLedControl
 ```
 sudo systemctl restart hermesledcontrol
 ```
