@@ -121,7 +121,6 @@ After=multi-user.target
 [Service]
 Type=simple
 ExecStart=/usr/bin/python2 /home/respeaker/leds_ring/turn_on_leds.py
-Restart=always
 
 [Install]
 WantedBy=multi-user.target
