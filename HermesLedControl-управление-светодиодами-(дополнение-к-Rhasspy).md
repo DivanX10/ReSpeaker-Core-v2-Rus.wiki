@@ -69,6 +69,11 @@ sudo ./hlc_download.sh
 
 ![image](https://user-images.githubusercontent.com/64090632/229899155-99f4cf3a-79ba-483a-b794-6a465c1fd06e.png)
 
+Соглашаемся на применение настроек для ReSpeaker Core v2
+
+![image](https://user-images.githubusercontent.com/64090632/230176981-5c8bcfed-cd8e-4085-8435-3c56da26e600.png)
+
+
 
 Отказываемся на применение настроек для ReSpeaker Core v2, нам это не нужно, так как устанавливаемые пакеты все равно не будут работать с ReSpeaker Core v2. Наш рабочий вариант, это Pixel Ring/ 
 
@@ -77,7 +82,8 @@ sudo ./hlc_download.sh
 
 Установка завершена
 
-![image](https://user-images.githubusercontent.com/64090632/229899665-0cd9565d-df48-4b53-a5ff-8a4dd1a3ccc9.png)
+![image](https://user-images.githubusercontent.com/64090632/230177143-4d54108e-47c0-453b-9734-e3c7ee388af7.png)
+
 
 
 
