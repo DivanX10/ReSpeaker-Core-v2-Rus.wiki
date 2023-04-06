@@ -116,6 +116,12 @@
 </details>
 
 
+<details>
+  <summary>Дополнительные источники</summary>
+  
 
+* [mic_array](https://github.com/respeaker/mic_array)
+  
+</details>
 
 
