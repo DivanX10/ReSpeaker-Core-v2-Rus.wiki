@@ -35,7 +35,7 @@ apt --fix-broken install
 
 Устанавливаем Rhasspy
 ```
-sudo dpkg -i ./rhasspy_armhf.deb
+sudo dpkg -i rhasspy_armhf.deb
 ```
 
 Настроим mosquitto
