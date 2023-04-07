@@ -30,7 +30,7 @@ sudo apt install -y python3-espeak jq sox python3-pyaudio libatlas3-base libopen
 
 Если возникают ошибки при установки пакетов
 ```
-apt --fix-broken install
+sudo apt --fix-broken install
 ```
 
 Устанавливаем Rhasspy
@@ -90,7 +90,7 @@ PATH="$PATH:/usr/sbin" rhasspy --profile ru
 
 Создадим файл-службу rhasspy.service
 ```
-nano /etc/systemd/system/rhasspy.service
+sudo nano /etc/systemd/system/rhasspy.service
 ```
 
 Добавим запись
