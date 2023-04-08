@@ -4,18 +4,26 @@
 
 
 ### Установка Rhasspy Voice Assistant на Debian 10
+
+Перед установкой Rhasspy установим пакеты, без которых Rhasspy не запустится и будет ругаться
+
+Установим пакеты
 ```
-cd
+sudo apt install -y python3-espeak jq sox python3-pyaudio libatlas3-base libopenblas-base portaudio19-dev mosquitto
+```
+
+Скачаем пакет `rhasspy_armhf.deb`, а после запустим установку
+```
 wget https://github.com/rhasspy/rhasspy/releases/download/v2.5.11/rhasspy_armhf.deb
 sudo dpkg -i rhasspy_armhf.deb
 ```
 
-Если не установлен mosquitto, хотя он ставится вместе с пакетом rhasspy_armhf.deb, но если по какой-то причине mosquitto не установился, то ставим командой
+Если возникают ошибки при установки пакетов
 ```
-sudo apt install -y mosquitto
+sudo apt --fix-broken install
 ```
 
-Создаем конфиг для mosquitto.conf
+Для доступа к mosquitto нужно дать разрешение на прослушивание. Создаем конфиг для mosquitto.conf
 ```
 sudo nano /etc/mosquitto/conf.d/mosquitto.conf
 ```
