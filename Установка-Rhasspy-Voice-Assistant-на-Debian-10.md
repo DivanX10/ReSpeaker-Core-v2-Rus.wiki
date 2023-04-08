@@ -9,7 +9,7 @@
 
 Установим пакеты
 ```
-sudo apt install -y python3-espeak jq sox libsox-fmt-mp3 python3-pyaudio libatlas3-base libopenblas-base portaudio19-dev mosquitto
+sudo apt install -y python3-espeak jq sox libsox-fmt-mp3 python3-pyaudio libatlas3-base libopenblas-base portaudio19-dev mosquitto supervisor
 ```
 
 Скачаем пакет `rhasspy_armhf.deb`, а после запустим установку
