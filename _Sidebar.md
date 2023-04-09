@@ -24,6 +24,7 @@
 * [Как расширить корневой раздел, если Debian стоит на SD карте](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Как-расширить-корневой-раздел,-если-Debian-стоит-на-SD-карте)
 * [Автоматическое монтирование SD card](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Автоматическое-монтирование-SD-card)
 * [Как создать домашнюю папку пользователя](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Как-создать-домашнюю-папку-пользователя)
+* [Как установить сервер Xrdp](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Как-установить-сервер-Xrdp)
   
 </details>
 
@@ -36,6 +37,7 @@
 * [Проверка и воспроизведение записи речи](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Проверка-и-воспроизведение-записи-речи)
 * [Установка и настройка Music Player Daemon](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Установка-и-настройка-Music-Player-Daemon)
 * [Debian 10 и 11. Нет звука](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Debian-10-и-11.-Нет-звука)
+* [Настраиваем шумоподавление](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Настраиваем-шумоподавление)
 
   
 </details>
@@ -56,7 +58,9 @@
   
 * [Установка Pixel Ring (RGB светодиодное кольцо на плате)](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Установка-Pixel-Ring-(RGB-светодиодное-кольцо-на-плате))
 * [Как использовать кнопку на плате](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Как-использовать-кнопку-на-плате)
-  
+* [Как включить светодиоды](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Как-включить-светодиоды)
+* [HermesLedControl управление светодиодами (дополнение к Rhasspy)](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/HermesLedControl-управление-светодиодами-(дополнение-к-Rhasspy))
+
 </details>
 
 
@@ -109,3 +113,14 @@
 * [3D модель корпуса для ReSpeaker Core v2.0](https://www.thingiverse.com/thing:5925329)
   
 </details>
+
+
+<details>
+  <summary>Дополнительные источники</summary>
+  
+
+* [mic_array](https://github.com/respeaker/mic_array)
+  
+</details>
+
+
