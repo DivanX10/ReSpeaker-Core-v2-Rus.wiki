@@ -238,7 +238,11 @@ sudo systemctl disable hermesledcontrol.service
 sudo nano /etc/systemd/system/hermesledcontrol.service
 ```
 
-
+Попасть в виртуальное окружение HermesLedControl
+```
+cd /home/respeaker/HermesLedControl
+source ./venv/bin/activate
+```
 
 
 
