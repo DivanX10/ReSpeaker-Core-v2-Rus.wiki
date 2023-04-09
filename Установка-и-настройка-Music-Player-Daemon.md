@@ -61,7 +61,7 @@ decoder {
 
 audio_output {
   type			"alsa"
-  name			"seeed8micvoicec"
+  name			"SeeedVoicecard"
   mixer_type		"software"
   mixer_control		"Master"
   mixer_device		"default"
