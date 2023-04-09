@@ -27,6 +27,7 @@
 * [Как расширить корневой раздел, если Debian стоит на SD карте](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Как-расширить-корневой-раздел,-если-Debian-стоит-на-SD-карте)
 * [Автоматическое монтирование SD card](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Автоматическое-монтирование-SD-card)
 * [Как создать домашнюю папку пользователя](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Как-создать-домашнюю-папку-пользователя)
+* [Как установить сервер Xrdp](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Как-установить-сервер-Xrdp)
   
 </details>
 
