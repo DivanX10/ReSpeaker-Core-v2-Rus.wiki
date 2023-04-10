@@ -108,7 +108,7 @@ sudo /home/respeaker/leds_ring/python turn_on_leds.py
 Создаем службу `ledsring.service`
 
 ```
-nano /etc/systemd/system/ledsring.service
+sudo nano /etc/systemd/system/ledsring.service
 ```
 
 Добавляем в созданный файлик `ledsring.service`
