@@ -223,7 +223,7 @@ sudo apt update && sudo apt install espeak ffmpeg libespeak1 portaudio19-dev
 
 и установить эти пакеты
 ```
-pip install wheel pyttsx3 PyAudio
+pip install wheel pyttsx3 PyAudio webrtcvad
 ```
 
 
