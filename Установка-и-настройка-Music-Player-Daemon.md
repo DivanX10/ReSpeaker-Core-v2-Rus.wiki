@@ -37,17 +37,23 @@ echo > /etc/mpd.conf
 nano /etc/mpd.conf
 ```
 
-Мой рабочий конфиг для работы MPD
+***
+
+Рабочие конфигурации для работы MPD. Ниже варианты на выбор
+
+<details>
+  <summary>Вариант 1. Пути к /var/lib/mpd и пользователь mpd</summary>
+  
+
 ```
-music_directory			"/home/mpd/music"
-playlist_directory		"/home/mpd/playlists"
-db_file				"/home/mpd/tag_cache"
-log_file			"/home/mpd/mpd.log"
-pid_file			"/home/mpd/pid"
-state_file			"/home/mpd/state"
-sticker_file			"/home/mpd/sticker.sql"
-user				"root"
-group				"root"
+music_directory			"/var/lib/mpd/music"
+playlist_directory		"/var/lib/mpd/playlists"
+db_file				"/var/lib/mpd/tag_cache"
+log_file			"/var/log/mpd/mpd.log"
+pid_file			"/run/mpd/pid"
+state_file			"/var/lib/mpd/state"
+sticker_file			"/var/lib/mpd/sticker.sql"
+user				"mpd"
 bind_to_address			"0.0.0.0"
 port				"6600"
 filesystem_charset		"UTF-8"
@@ -59,6 +65,23 @@ decoder {
         #config_file	"/etc/timidity/timidity.cfg"
 }
 
+audio_output {
+	type		"alsa"
+	name		"SeeedVoicecard"
+	device		"hw:0,1"
+	mixer_type      "software"
+	mixer_device	"default"
+	mixer_control	"Playback"
+}
+```
+  
+</details>
+
+<details>
+  <summary>Вариант 2. Пути к /home/mpd/ и пользователь root</summary>
+  
+
+```
 music_directory			"/home/mpd/music"
 playlist_directory		"/home/mpd/playlists"
 db_file				"/home/mpd/tag_cache"
@@ -86,8 +109,12 @@ audio_output {
 	mixer_device	"default"
 	mixer_control	"Playback"
 }
-
 ```
+  
+</details>
+
+
+***
 
 ### Команды
 
