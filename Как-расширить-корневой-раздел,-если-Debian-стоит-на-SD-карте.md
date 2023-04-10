@@ -95,7 +95,7 @@ df -hT
 
 Теперь меняем размер командой
 ``` 
-resize2fs /dev/mmcblk0p2
+sudo resize2fs /dev/mmcblk0p2
 ```
 
 Теперь размер изменился и системе стало доступно 30G
