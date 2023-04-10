@@ -44,10 +44,21 @@ cp ./assets/noisetorch.desktop ~/.local/share/applications
 cp ./assets/icon/noisetorch.png ~/.local/share/icons/hicolor/256x256/apps
 ```
 
+С gnome это можно сделать с помощью
+```
+gtk-update-icon-cache
+```
+
+Предоставьте ему необходимые разрешения с помощью setcap
+```
+sudo setcap 'CAP_SYS_RESOURCE=+ep' ~/.local/bin/noisetorch
+```
+
 Запускать `noisetorch` в терминале на удаленном рабочем столе
 ```
 ~/.local/bin/noisetorch
 ```
+
 
 ### Источники
 * [Real-time Noise Suppression Plugin](https://github.com/werman/noise-suppression-for-voice)
