@@ -8,7 +8,7 @@
 wget https://go.dev/dl/go1.20.3.linux-armv6l.tar.gz
 ```
 
-Распакуем архив в /usr/local
+Распакуем архив в `/usr/local`
 ```
 sudo tar -C /usr/local -xzf go1.20.3.linux-armv6l.tar.gz
 ```
@@ -44,7 +44,7 @@ cp ./assets/noisetorch.desktop ~/.local/share/applications
 cp ./assets/icon/noisetorch.png ~/.local/share/icons/hicolor/256x256/apps
 ```
 
-Запускать noisetorch в терминале на рабочем столе
+Запускать `noisetorch` в терминале на удаленном рабочем столе
 ```
 ~/.local/bin/noisetorch
 ```
