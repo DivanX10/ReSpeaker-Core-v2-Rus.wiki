@@ -40,8 +40,8 @@
 * [Проверка и воспроизведение записи речи](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Проверка-и-воспроизведение-записи-речи)
 * [Установка и настройка Music Player Daemon](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Установка-и-настройка-Music-Player-Daemon)
 * [Debian 10 и 11. Нет звука](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Debian-10-и-11.-Нет-звука)
-* [Настраиваем шумоподавление](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Настраиваем-шумоподавление)
-
+* [Как настроить шумоподавление](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Настраиваем-шумоподавление)
+* [Как установить rnnoise](https://github.com/DivanX10/ReSpeaker-Core-v2-Rus/wiki/Как-установить-rnnoise)
   
 </details>
 
