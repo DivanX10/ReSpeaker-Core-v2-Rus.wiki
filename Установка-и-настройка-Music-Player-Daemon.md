@@ -59,12 +59,32 @@ decoder {
         #config_file	"/etc/timidity/timidity.cfg"
 }
 
+music_directory			"/home/mpd/music"
+playlist_directory		"/home/mpd/playlists"
+db_file				"/home/mpd/tag_cache"
+log_file			"/home/mpd/mpd.log"
+pid_file			"/home/mpd/pid"
+state_file			"/home/mpd/state"
+sticker_file			"/home/mpd/sticker.sql"
+user				"root"
+group				"root"
+bind_to_address			"0.0.0.0"
+port				"6600"
+filesystem_charset		"UTF-8"
+
+decoder {
+        plugin		"wildmidi"
+        enabled		"no"
+        #config_file	"/etc/timidity/timidity.cfg"
+}
+
 audio_output {
-  type			"alsa"
-  name			"SeeedVoicecard"
-  mixer_type		"software"
-  mixer_control		"Master"
-  mixer_device		"default"
+	type		"alsa"
+	name		"SeeedVoicecard"
+	device		"hw:0,1"
+	mixer_type      "software"
+	mixer_device	"default"
+	mixer_control	"Playback"
 }
 
 ```
