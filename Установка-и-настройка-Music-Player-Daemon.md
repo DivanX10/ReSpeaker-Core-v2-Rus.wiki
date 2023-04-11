@@ -42,7 +42,7 @@ sudo nano /etc/mpd.conf
 Рабочие конфигурации для работы MPD. Ниже варианты на выбор
 
 <details>
-  <summary>Вариант 1. Пути к /var/lib/mpd и пользователь mpd</summary>
+  <summary>Вариант 1. Настройка для ALSA. Пути к /var/lib/mpd и пользователь mpd</summary>
   
 
 ```
@@ -78,7 +78,7 @@ audio_output {
 </details>
 
 <details>
-  <summary>Вариант 2. Пути к /home/mpd/ и пользователь root</summary>
+  <summary>Вариант 2. Настройка для ALSA. Пути к /home/mpd/ и пользователь root</summary>
   
 
 ```
@@ -113,6 +113,43 @@ audio_output {
   
 </details>
 
+
+<details>
+  <summary>Вариант 3. Настройка для PulseAudio. Пути к /home/mpd/ и пользователь root</summary>
+  
+
+```
+music_directory			"/home/mpd/music"
+playlist_directory		"/home/mpd/playlists"
+db_file				"/home/mpd/tag_cache"
+log_file			"/home/mpd/mpd.log"
+pid_file			"/home/mpd/pid"
+state_file			"/home/mpd/state"
+sticker_file			"/home/mpd/sticker.sql"
+user				"root"
+group				"root"
+bind_to_address			"0.0.0.0"
+port				"6600"
+filesystem_charset		"UTF-8"
+
+decoder {
+        plugin		"wildmidi"
+        enabled		"no"
+        #config_file	"/etc/timidity/timidity.cfg"
+}
+
+
+audio_output {
+        type            "pulse"
+        name            "SeeedVoicecard"
+        mixer_type      "software"
+        mixer_control   "Master"
+        mixer_device    "default"
+}
+
+```
+  
+</details>
 
 ***
 
