@@ -2,7 +2,7 @@
 
 Предварительно обновим пакеты
 ```
-apt update && sudo apt upgrade -y
+sudo apt update && sudo apt upgrade -y
 ```
 
 Установить пакет mpd
@@ -13,28 +13,28 @@ sudo apt install -y mpd
 ### Настройка
 Сделаем копию mpd.conf
 ```
-mkdir -p /home/backup/mpd
+sudo mkdir -p /home/backup/mpd
 cp /etc/mpd.conf /home/backup/mpd
 ```
 
 Создадим папки: music, playlists
 ```
-mkdir -p /home/mpd/music /home/mpd/playlists
+sudo mkdir -p /home/mpd/music /home/mpd/playlists
 ```
 
 Создадим файлы: tag_cache, pid, state, sticker.sql
 ```
-touch /home/mpd/music /home/mpd/playlists /home/mpd/tag_cache /home/mpd/pid /home/mpd/state /home/mpd/sticker.sql
+sudo touch /home/mpd/music /home/mpd/playlists /home/mpd/tag_cache /home/mpd/pid /home/mpd/state /home/mpd/sticker.sql
 ```
 
 Удалим все содержимое в mpd.conf
 ```
-echo > /etc/mpd.conf
+sudo echo > /etc/mpd.conf
 ```
 
 Настройка конфигурации mpd.conf
 ```
-nano /etc/mpd.conf
+sudo nano /etc/mpd.conf
 ```
 
 ***
@@ -120,19 +120,19 @@ audio_output {
 
 Запустить MPD
 ```
-systemctl start mpd
+sudo systemctl start mpd
 ```
 Остановить MPD
 ```
-systemctl stop mpd
+sudo systemctl stop mpd
 ```
 Перезапустить MPD
 ```
-systemctl restart mpd
+sudo systemctl restart mpd
 ```
 Посмотреть статус MPD
 ```
-systemctl status mpd
+sudo systemctl status mpd
 ```
 
 
