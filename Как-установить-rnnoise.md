@@ -40,8 +40,13 @@ cd NoiseTorch
 make
 ```
 
+Так выглядит успешная компиляция NoiseTorch-ng
 
-Установка
+![image](https://user-images.githubusercontent.com/64090632/231125891-c7829874-51ce-4c6a-9bb2-6e2040c729a7.png)
+
+
+
+После того как успешно скопилировали NoiseTorch-ng, приступаем к установке
 ```
 mkdir -p ~/.local/bin
 cp ./bin/noisetorch ~/.local/bin/
