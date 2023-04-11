@@ -116,6 +116,35 @@ RestartSec=30
 WantedBy=multi-user.target
 ```
 
+Если хотите использовать шумоподавление в Rhasspy, то надо добавить код в автозагрузку. Подробнее про шумоподавление читаем [здесь](https://habr.com/ru/articles/243977/)
+```
+ExecStart=/bin/bash -lc 'PULSE_PROP="filter.want=echo-cancel" /usr/bin/rhasspy --profile ru 2>&1 | cat'
+```
+
+Полностью выглядит так
+```
+[Unit]
+Description=Rhasspy Service
+After=network-online.target
+
+[Service]
+Type=simple
+User=respeaker
+Group=respeaker
+WorkingDirectory=/home/respeaker/.config/rhasspy/
+ExecStart=/bin/bash -lc 'PULSE_PROP="filter.want=echo-cancel" /usr/bin/rhasspy --profile ru 2>&1 | cat'
+
+StandardOutput=syslog
+StandardError=syslog
+SyslogIdentifier=rhasspy
+Restart=on-failure
+RestartSec=30
+
+[Install]
+WantedBy=multi-user.target
+```
+
+
 Назначаем владельца папке, укажем пользователя и группу respeaker
 ```
 chown respeaker:respeaker /home/respeaker/.config/rhasspy
