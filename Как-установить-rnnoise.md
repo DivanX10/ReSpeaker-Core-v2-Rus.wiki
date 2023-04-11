@@ -68,6 +68,7 @@ sudo setcap 'CAP_SYS_RESOURCE=+ep' ~/.local/bin/noisetorch
 ```
 ~/.local/bin/noisetorch
 ```
+![image](https://user-images.githubusercontent.com/64090632/231127560-1e989986-14db-4202-b1a7-d9f73d73eea9.png)
 
 
 ### Источники
