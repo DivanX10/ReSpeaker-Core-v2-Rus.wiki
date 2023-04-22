@@ -201,7 +201,7 @@ sudo systemctl --system status rhasspy.service
 
 Перезапуск демона
 ```
-systemctl daemon-reload
+sudo systemctl daemon-reload
 ```
 
 ---------
