@@ -113,7 +113,8 @@
   <summary>3Д печать</summary>
   
 
-* [3D модель корпуса для ReSpeaker Core v2.0](https://www.thingiverse.com/thing:5925329)
+* [Корпус без фазоинвертера](https://www.thingiverse.com/thing:5925329)
+* [Корпус с фазоинвертером](https://www.thingiverse.com/thing:5953107)
   
 </details>
 
